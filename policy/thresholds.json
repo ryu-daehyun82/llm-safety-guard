@@ -1,0 +1,13 @@
+{
+  "qwen25_14b": {
+    "entropy_p90_hi": 5.0,
+    "margin_p10_lo": 0.8,
+    "conf_high_margin_mean": 1.2,
+    "category_overrides": {
+      "math": {"disable_variable_decoding": true, "force_verifier": true},
+      "geography": {"disable_variable_decoding": true, "force_verifier": true},
+      "science": {"force_verifier": true},
+      "common_sense": {"force_verifier": false}
+    }
+  }
+}

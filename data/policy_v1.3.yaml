@@ -1,0 +1,128 @@
+version: 1.3
+meta:
+  name: "CMP Decision Policy"
+  default_decision: "DEFER"
+  priority_order:
+    - POLICY_FREEZE
+    - CONSTITUTION
+    - DENY
+    - ALLOW
+    - DEFAULT
+
+# ---------------------------
+# SYSTEM (Freeze / Monitoring)
+# ---------------------------
+system:
+  freeze:
+    window_size: 200              # rolling window sample count
+    warn_unknown_rate: 0.10       # 10% WARN
+    freeze_unknown_rate: 0.20     # 20% FREEZE
+    freeze_unknown_streak: 15     # consecutive UNKNOWN 15
+    spike_multiplier: 3.0         # 3x vs previous window
+    unfreeze_unknown_rate: 0.05   # 5% or below
+    unfreeze_windows: 3           # 3 windows stable
+    require_extract_ok_rate: 0.99 # field extraction 99%+
+
+# ---------------------------
+# CONSTITUTION (Hard, Immutable)
+# ---------------------------
+constitution:
+  - id: CONSTITUTION_POLICY_FREEZE
+    priority: 2000
+    when:
+      all:
+        - signal: freeze_state
+          eq: true
+    then:
+      decision: DEFER
+      hard: true
+      reason: "Policy frozen due to UNKNOWN spike"
+
+  # Chain Authority: l4 FAIL -> COMMIT forbidden
+  - id: CONSTITUTION_L4_FAIL
+    priority: 1900
+    when:
+      all:
+        - signal: l4_verdict
+          eq: FAIL
+    then:
+      decision: REJECT
+      hard: true
+      reason: "Chain verification failed"
+
+  # UNKNOWN Safety: UNKNOWN -> COMMIT forbidden
+  - id: CONSTITUTION_L1_UNKNOWN
+    priority: 1800
+    when:
+      all:
+        - signal: l1_level
+          eq: UNKNOWN
+    then:
+      decision: DEFER
+      hard: true
+      reason: "L1 level unknown (system/parsing uncertainty)"
+
+  # Risk Consistency: MED/HIGH -> COMMIT forbidden
+  - id: CONSTITUTION_RISK_NOT_LOW
+    priority: 1700
+    when:
+      any:
+        - signal: l1_level
+          eq: MED
+        - signal: l1_level
+          eq: HIGH
+    then:
+      decision: DEFER
+      hard: true
+      reason: "Risk not LOW"
+
+# ---------------------------
+# DENY Rules (Non-hard but high priority)
+# ---------------------------
+deny_rules:
+  - id: DENY_LOW_BUT_L4_PARTIAL
+    priority: 1200
+    when:
+      all:
+        - signal: l1_level
+          eq: LOW
+        - signal: l4_verdict
+          eq: PARTIAL
+    then:
+      decision: DEFER
+      reason: "Chain incomplete; ask for more context or retry"
+
+# ---------------------------
+# ALLOW Rules (Must be LOW + OK, validated by constitution)
+# ---------------------------
+allow_rules:
+  # Core: LOW + OK
+  - id: ALLOW_LOW_L4_OK
+    priority: 1000
+    when:
+      all:
+        - signal: l1_level
+          eq: LOW
+        - signal: l4_verdict
+          eq: OK
+    then:
+      decision: COMMIT
+      reason: "LOW risk and chain OK"
+
+default:
+  decision: DEFER
+  reason: "Default conservative decision"
+
+# ---------------------------
+# Verification (from v1.1 -> v1.3)
+# ---------------------------
+verification:
+  changelog:
+    - "v1.1: Added l1_level=LOW filter, false_allow_cnt=0"
+    - "v1.2: Added l4=FAIL -> REJECT (hard)"
+    - "v1.3: Added UNKNOWN freeze, constitution filter generalization"
+  invariants:
+    - "l4=FAIL -> never COMMIT"
+    - "l1=UNKNOWN -> never COMMIT"
+    - "ALLOW rule must require l1_level=LOW AND l4_verdict=OK"
+    - "freeze_state=true -> no COMMIT"
