@@ -1,21 +1,28 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "llm-safety-guard"
 version = "0.1.0"
-description = "Multi-layer LLM safety guards, immutable constitution policy engine, 5-stage WriteGate, and Context Trust Gate"
-readme = "README.md"
-license = { text = "MIT" }
-requires-python = ">=3.11"
-dependencies = ["pyyaml>=6.0"]
+description = "External guard layers and reproducible language model experiment records"
+readme = "README.en.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "dany"}]
+dependencies = ["pyyaml>=6"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8.0"]
+dev = ["pytest>=7"]
 
-[tool.setuptools]
-packages = ["layers", "policy", "adversarial", "scripts"]
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"llm_safety_guard.policy" = ["data/*.yaml", "thresholds.json"]
 
 [tool.pytest.ini_options]
-testpaths = ["layers", "tests"]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "--basetemp=.pytest-tmp"
