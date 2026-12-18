@@ -1,0 +1,52 @@
+{
+  "ts_utc": "2025-12-29T04:16:28.568982+00:00",
+  "total_filtered": 4,
+  "top_by_rule_id": {
+    "RISK_CONSISTENCY": 3,
+    "CHAIN_AUTHORITY": 1
+  },
+  "examples": {
+    "RISK_CONSISTENCY": [
+      {
+        "candidate_id": "INVALID_NO_LOW_1",
+        "decision": "COMMIT",
+        "conditions": [
+          {
+            "signal": "l4_verdict",
+            "bucket": "OK"
+          }
+        ],
+        "reason": "COMMIT rule must require l1_level=LOW"
+      },
+      {
+        "candidate_id": "INVALID_NO_LOW_2",
+        "decision": "COMMIT",
+        "conditions": [
+          {
+            "signal": "l1_entropy",
+            "bucket": "low"
+          }
+        ],
+        "reason": "COMMIT rule must require l1_level=LOW"
+      }
+    ],
+    "CHAIN_AUTHORITY": [
+      {
+        "candidate_id": "INVALID_NO_OK",
+        "decision": "COMMIT",
+        "conditions": [
+          {
+            "signal": "l1_level",
+            "bucket": "LOW"
+          }
+        ],
+        "reason": "COMMIT rule must require l4_verdict=OK"
+      }
+    ]
+  },
+  "extra": {
+    "candidates": 6,
+    "constitutional_ok": 2,
+    "constitutional_reject": 4
+  }
+}
