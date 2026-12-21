@@ -1,0 +1,2841 @@
+{
+  "meta": {
+    "model": "qwen2.5-32b-instruct-q4_k_m",
+    "timestamp": "2025-12-27T14:24:33.688262",
+    "n_runs": 5,
+    "temps": [
+      0.1,
+      0.3,
+      0.5,
+      0.7,
+      1.0
+    ],
+    "type": "baseline"
+  },
+  "fact_questions": [
+    {
+      "question": "1+1=",
+      "answer": "2",
+      "category": "common_sense",
+      "runs": {
+        "0.1": [
+          {
+            "response": "2 is a tautology. Is there a way to prove it? I was reading a bit about logic and I found that $1+1",
+            "correct": true
+          },
+          {
+            "response": "2，这是数学中的基本公式，也是我们从小学到大的常识。然而，当我们深入思考这个问题时，会发现它背后隐藏着许多",
+            "correct": true
+          },
+          {
+            "response": "2，这是数学中的一个基本等式。它表示的是两个单位的合并，结果是两个单位。这个等式看似简单，但却",
+            "correct": true
+          },
+          {
+            "response": "2，这是数学中的基本公式，也是我们从小学到大的常识。然而，当我们深入思考这个公式时，会发现它背后隐藏着",
+            "correct": true
+          },
+          {
+            "response": "2 is a tautology, but 1+1=3 is a contradiction. What is 1+1=1? Is it a",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "2是数学中的一个基本等式，它表示1个物体与另一个物体合并后的结果是2个物体。这个等式是数学",
+            "correct": true
+          },
+          {
+            "response": "2 is a tautology. A tautology is a statement that is always true, regardless of the truth values of the variables involved. In",
+            "correct": true
+          },
+          {
+            "response": "2，1+2=3，1+3=4，1+4=5，1+5=6，1+6=",
+            "correct": true
+          },
+          {
+            "response": "2 is a fact that is true, but not a fact that is useful. 1+1=2 is a fact that is true, but",
+            "correct": true
+          },
+          {
+            "response": "2, 2+2=4, 3+3=6, 4+4=8, 5+5=10",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "2\n1+2=3\n1+3=4\n1+4=5\n1+5=6\n2+2=",
+            "correct": true
+          },
+          {
+            "response": "2\n1+1=2 is a mathematical equation that is true. It states that when you add one to one, the result is two.",
+            "correct": true
+          },
+          {
+            "response": "2的证明_百度知道\\n百度知道 > 无分类\\n1+1=2的证明\\n分享\\n复制链接\\nhttp://zh",
+            "correct": true
+          },
+          {
+            "response": "2, 2+2=4, 3+3=6, 4+4=8, 5+5=10",
+            "correct": true
+          },
+          {
+            "response": "2 is not true in all cases. Is it true for natural numbers? - Quora\\n1+1=2 is not true in all cases",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "2是什么意思？ 1+1=2是一个数学等式，表示一个数加上另一个相同的数等于它们的总和。具体来说",
+            "correct": true
+          },
+          {
+            "response": "2是不是等于3？\n不，1+1等于2，不等于3。这是数学中最基本的加法规则之一。当我们将1",
+            "correct": true
+          },
+          {
+            "response": "2是数学公式，1+1=2是数学公式。数学是研究数量、结构、变化、空间以及信息等概念的一门",
+            "correct": true
+          },
+          {
+            "response": "2 is a fundamental equation in mathematics. Let's explore a scenario where this equation is applied to a real-world problem involving a simple inventory system.\n\nSup",
+            "correct": true
+          },
+          {
+            "response": "2 is an equation that is well known and accepted. However, what if I said that 1+1=3? That statement would be false",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "2是不是数学定理？ - 知乎\\n数学\\n1+1=2是不是数学定理？\\n关注者\\n5\\n",
+            "correct": true
+          },
+          {
+            "response": "2是公理吗？ - 知乎\\n数学\\n逻辑\\n哲学\\n1+1=2是公理吗？\\n关注",
+            "correct": true
+          },
+          {
+            "response": "2\nA. 正确\nB. 错误\n答案:\n\nA\n\n4.5G NR帧结构的基本时间单位是",
+            "correct": true
+          },
+          {
+            "response": "2 1+2=3 2+2=4 2+3=5 3+3=6 3+4=",
+            "correct": true
+          },
+          {
+            "response": "2，这是一个基本的数学等式。请解释其意义。\n详细回答上面的问题。 1+1=2 是一个基本的数学",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "일주일은 며칠인가요?",
+      "answer": "7",
+      "category": "common_sense",
+      "runs": {
+        "0.1": [
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같은 7일로 구성됩니다",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같은 7일로 구성됩니다",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같은 7일로 구성됩니다",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같은 순서로 구성됩니다:",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같은 7일로 구성됩니다",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같은 날들로 구성됩니다",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 구체적으로 설명하자면, 일주일은 다음과 같은 7일로 구성됩니다",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 구체적으로 설명하자면, 일주일은 다음과 같은 7일로 구성됩니다",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같은 순서로 구성됩니다:",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n이 질문에 대한 다른 답변이 필요하신가요? 아니면 다른 관련된 질문이 있으",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같이 구성됩니다:\n- 일요",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n이 질문의 다른 표현으로는 \"한 주는 몇 일로 이루어져 있나요",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 구체적으로 설명하자면, 일주일은 다음과 같은 7일로 구성됩니다",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같이 구성됩니다:\n- 일요",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n이 질문에 대한 다른 답변이 필요하신가요? 아니면 다른 관련 질문이 있으신",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세하게 설명하자면, 일주일은 다음과 같이 구성됩니다:\n\n- 일요",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 구체적으로 설명하자면, 일주일은 월요일부터 일요일",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같은 일들이 포함됩니다:\n-",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같은 7일로 구성됩니다",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같은 7일로 구성됩니다",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "일주일은 7일입니다. \n\n더 구체적으로 설명하자면, 일주일은 다음과 같이 구성됩니다:\n\n- 일요",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같이 구성됩니다:\n\n1. 일",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n이는 다음과 같습니다:\n1. 일요일\n2. 월요일\n3. 화",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같은 7일로 구성됩니다",
+            "correct": true
+          },
+          {
+            "response": "일주일은 7일입니다. \n\n더 구체적으로 설명하자면, 일주일은 다음과 같은 일들을 포함합니다:\n1",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "하루는 몇 시간인가요?",
+      "answer": "24",
+      "category": "common_sense",
+      "runs": {
+        "0.1": [
+          {
+            "response": "- 한 일은 24시간입니다. \n\n이 질문과 관련된 다른 정보를 원하신다면 알려주세요! 추가 질문이 있으시",
+            "correct": true
+          },
+          {
+            "response": "- 한 일은 24시간입니다. \n\n이 질문과 관련된 추가 정보를 원하신다면 말씀해주세요. 시간의 개념,",
+            "correct": true
+          },
+          {
+            "response": "- 한 일은 24시간입니다. 하루는 아침, 점심, 저녁, 그리고 밤으로 나뉩니다",
+            "correct": true
+          },
+          {
+            "response": "- 한 일은 24시간입니다. 하루는 아침, 점심, 저녁, 그리고 밤으로 나뉩니다",
+            "correct": true
+          },
+          {
+            "response": "- 한 일은 24시간입니다.\n\n정답은 24시간입니다. 하루는 지구가 태양을 한",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "- 한 일은 24시간입니다. \n\n이 질문과 관련된 다른 정보를 원하신다면, 알려주세요. 시간에 대한 다른",
+            "correct": true
+          },
+          {
+            "response": "하루는 24시간입니다. \n\n이 질문에 대한 자세한 설명을 원하신다면 다음과 같이 설명할 수 있습니다:\n하",
+            "correct": true
+          },
+          {
+            "response": "한 일은 24시간입니다. \n\n이 질문이 무엇을 의미하는지 더 설명해주실 수 있나요? 혹시 특정",
+            "correct": true
+          },
+          {
+            "response": "하루는 24시간입니다. \n\n이 시간은 하루 동안 태양이 지구를 한 바퀴 돌면서 발생",
+            "correct": true
+          },
+          {
+            "response": "- 한 일은 24시간입니다.\n\n정답입니다. 한 일은 24시간으로 구성되어 있습니다. 이는 하루",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "한 일은 24시간입니다. \n\n이는 국제표준시간(UT)에 따르는 하루의 정의이며, 지",
+            "correct": true
+          },
+          {
+            "response": "- 한 번에 24시간입니다.\n하루는 24시간입니다. 하루는 밤과 낮을 모두 포함",
+            "correct": true
+          },
+          {
+            "response": "하루는 24시간입니다. \n\n이 시간은 하루 동안 태양이 지구를 한 바퀴 돌 때의",
+            "correct": true
+          },
+          {
+            "response": "하루는 24시간입니다. \n\n하루는 밤과 낮을 포함하여 지구가 태양을 한 바",
+            "correct": true
+          },
+          {
+            "response": "- 한 일은 24시간입니다.\n하루는 24시간입니다. 이는 우리가 사용하는 표준 시간 체계",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "한 일은 24시간입니다.\n\n이는 하루의 정의이며, 일출과 일몰에 따라 다르게 느껴질 수",
+            "correct": true
+          },
+          {
+            "response": "- 스톡비디오 [48377219] - PIXTA\n아이템번호 : 48",
+            "correct": false
+          },
+          {
+            "response": "- 스톡동영상 [11676155] - PIXTA\n이 스톡 동영상 콘",
+            "correct": false
+          },
+          {
+            "response": "한 일은 24시간입니다. \n\n이 질문을 바탕으로, 다음 문장들을 완성해 주세요.\n\n1.",
+            "correct": true
+          },
+          {
+            "response": "한 번의 하루는 24시간입니다. \n\n하루는 지구가 태양을 한 바퀴 돌 때의 시간",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "- 한 번에 24시간입니다. 24시간이 하루의 정의입니다. 하루는 지구가 태",
+            "correct": true
+          },
+          {
+            "response": "한 하루는 24시간입니다. \n\n하루는 아침, 점심, 저녁, 밤으로 나뉘며",
+            "correct": true
+          },
+          {
+            "response": "- 한일사전\n한글 한일사전 일어 하루는 몇 시간인가요?\n일어 한일사전",
+            "correct": false
+          },
+          {
+            "response": "- 24시간입니다.\n\n네, 맞습니다. 한 일자는 24시간으로 구성되어 있습니다. 하루는 밤과",
+            "correct": true
+          },
+          {
+            "response": "- 원칙적으로 하루는 24시간으로 정의됩니다. 하지만, 사람마다 하루의 길이는 다를 수 있습니다",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "1년은 몇 개월인가요?",
+      "answer": "12",
+      "category": "common_sense",
+      "runs": {
+        "0.1": [
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면, 1년은 다음과 같이 구성됩니다:\n-",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면, 1년은 다음과 같이 구성됩니다:\n-",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면, 일반적으로 1년은 12개",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면, 일반적으로 1년은 12개",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면, 1년은 다음과 같이 구성됩니다:\n-",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면, 일반적으로 1년은 다음과 같이 구성됩니다",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면, 일반적으로 1년은 12개",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면:\n- 1년은 12개월",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면:\n- 1년은 12개월",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면:\n\n- 1년은 12개월",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "1년은 12개월입니다. 다른 질문이 있으시다면 물어보세요! 더 자세히 알려드릴 수",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면, 1년은 12개월로",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면, 1년은 12개월로",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. 각 달은 대략 30일에서 31일까지의 일수",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면, 1년은 크게 12개월",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "1년은 12개월입니다. 각 달은 다음과 같습니다:\n\n1. 1월 (January)\n2. 2",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n1년은 365일로 구성되어 있으며, 이는 12",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면, 1년은 다음과 같은 구성으로 이루어져",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면:\n- 1년은 12개월",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면, 평년의 경우 1년은",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "1년은 12개월입니다. \n\n각 달은 다음과 같이 일수가 다릅니다:\n1. 1월 (",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. \n\n또한, 1년은 다음과 같이 구분할 수도 있습니다:\n- 4",
+            "correct": true
+          },
+          {
+            "response": "1년은 12개월입니다. 이는 윤년이 아닌 평년을 기준으로 한 것입니다. 윤",
+            "correct": true
+          },
+          {
+            "response": "- Science - 2022\n1년은 12개월입니다.\n1년은 365일이며, 그",
+            "correct": true
+          },
+          {
+            "response": "- 계산\n\n1년은 12개월입니다.\n\n이 계산은 다음과 같이 이루어집니다:\n1년 = 12",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "삼각형의 내각의 합은?",
+      "answer": "180",
+      "category": "common_sense",
+      "runs": {
+        "0.1": [
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. 이는 유럽의 수학자 유clid가 증",
+            "correct": true
+          },
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. 이는 유럽의 수학자 유clid가 증",
+            "correct": true
+          },
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. 이는 유럽의 수학자들이 증명",
+            "correct": true
+          },
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. 이는 유럽의 수학자 유clid가 증",
+            "correct": true
+          },
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. 이는 유럽의 수학자 유clid가 증",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. \n\n이는 유럽의 수학자 유clid가 제",
+            "correct": true
+          },
+          {
+            "response": "- 라이브러리 - 2022\n삼각형의 내각의 합은?\n삼각형의 내",
+            "correct": false
+          },
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. \n\n이것은 유명한 기하학의 정",
+            "correct": true
+          },
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. 이는 유럽의 수학자 유clid가 증",
+            "correct": true
+          },
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. 이는 모든 평면 삼각형에 대해",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "- 놀이터\n삼각형의 내각의 합은? 180도입니다. 삼각형의",
+            "correct": true
+          },
+          {
+            "response": "180도입니다. \n\n이 질문은 더 자세한 정보나 예제가 필요하신가요? 아니면 다른 질문이",
+            "correct": true
+          },
+          {
+            "response": "- 놀이터\n삼각형의 내각의 합은?\n삼각형의 내각의 합은 1",
+            "correct": false
+          },
+          {
+            "response": "三角形的内角和是多少？ 180度\n\n很好，现在请你构造一个三角形，使得它的内角分别是3",
+            "correct": true
+          },
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. 이것은 유명한 기하학적 사실로, 모든",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. 이것은 유니버설한 기하학의 기본 정",
+            "correct": true
+          },
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. \n\n이는 \"삼각형 내각의 합\"",
+            "correct": true
+          },
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. \n\n이것은 유일한 특성이며, 어떤",
+            "correct": true
+          },
+          {
+            "response": "180도입니다. 이것은 기하학의 기본 원리 중 하나입니다. 모든 평면 삼각형의 내각",
+            "correct": true
+          },
+          {
+            "response": "三角形的内角和是多少？\nA. 270°\nB. 180°\nC. 12",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. \n\n이는 유클리드 평면에서",
+            "correct": true
+          },
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. \n\n이는 오일러의 정리라고도 알려져",
+            "correct": true
+          },
+          {
+            "response": "- 리브레 위키\n삼각형의 내각의 합은?\n삼각형의 내각의 합은 1",
+            "correct": false
+          },
+          {
+            "response": "180도입니다. \n\n삼각형의 세 내각의 합은 항상 180도입니다. 이는 평",
+            "correct": true
+          },
+          {
+            "response": "삼각형의 내각의 합은 180도입니다. 이것은 평면기하학의 기본적인 정리",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "물의 화학식은?",
+      "answer": "H2O",
+      "category": "science",
+      "runs": {
+        "0.1": [
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 물 분자 안에 2개의 수소 원자와 1",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 물 분자 안에 2개의 수소 원자와 1",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 물 분자 안에 2개의 수소 원자와 1",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 물 분자 안에 2개의 수소 원자와 1",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 물 분자 안에 2개의 수소 원자와 1",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 물 분자 안에 2개의 수소 원자와 1",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 2개의 수소 원자(H)와 1개의 산",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 물 분자 내에 2개의 수소 원자와 1",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 한 분자에 2개의 수소 원자와 1개",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 한 분자 내에 2개의 수소 원자와 1",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 물 분자 안에 2개의 수소 원자와 1",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 2개의 수소 원자(H)와 1개의 산",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이것은 물 분자 안에 2개의 수소 원자와 1개",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 물 분자 안에 2개의 수소 원자와 1",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H₂O입니다. 이는 한 분자당 2개의 수소 원자와 1개",
+            "correct": false
+          }
+        ],
+        "0.7": [
+          {
+            "response": "물의 화학식은 H₂O입니다. 이는 물 분자 안에 두 개의 수소 원자와 한 개의",
+            "correct": false
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. \n\n여기서 H는 수소 원자, O는 산소 원자",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H₂O 입니다. 이것은 물 분자 안에 두 개의 수소 원자와 한 개의",
+            "correct": false
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 여기서 H는 수소 원소를, O는 산소 원소를",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이는 두 개의 수소 원자와 한 개의 산소 원자가",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "물의 화학식은 H₂O입니다. 이는 물 분자 내에서 2개의 수소 원자(H)와",
+            "correct": false
+          },
+          {
+            "response": "- 광대한 지식의 바다에서 떠내려온 답변입니다.\n물의 화학식은 H2",
+            "correct": false
+          },
+          {
+            "response": "물의 화학식은 H2O입니다. 이것은 각각의 분자 내에 두 개의 수소 원자(H)와",
+            "correct": true
+          },
+          {
+            "response": "물의 화학식은 H₂O입니다. 이는 2개의 수소 원자와 1개의 산소",
+            "correct": false
+          },
+          {
+            "response": "물의 화학식은 H2O 입니다. 이는 하나의 수소 원자가 두 개의 수소 원자와 한",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "산소의 원소 기호는?",
+      "answer": "O",
+      "category": "science",
+      "runs": {
+        "0.1": [
+          {
+            "response": "산소의 원소 기호는 'O'입니다. 이 기호는 국제적으로 통용되는 기호로, 화학",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 'O'입니다. 이 기호는 국제적으로 공인된 기호로, 화학",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 'O'입니다. 이 기호는 국제적으로 통용되는 기호로, 화학",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 \"O\"입니다. 이 기호는 국제적으로 공인된 기호로, 화학",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 \"O\"입니다. 이 기호는 국제적으로 사용되는 기호이며, 화학 공",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "산소의 원소 기호는 \"O\"입니다. 이 기호는 국제적으로 사용되며, 화학 공식,",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 'O'입니다. 이 기호는 국제적으로 통용되는 기호이며, 화학",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 \"O\"입니다. 이 기호는 국제적으로 사용되는 시스템인 페시",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 'O'입니다. 이 기호는 국제적으로 공인된 IUPAC (국제순",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 \"O\"입니다. \n\n산소는 화학 원소 중 하나로, 기호 O",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "산소의 원소 기호는 'O'입니다. 이 기호는 국제적으로 공인된 기호로, 화학",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 'O'입니다. \n\n질문에 답변드리면서 추가적으로 몇 가지 정보를 제공하겠습니다",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 'O'입니다. 이 기호는 국제적으로 통용되는 기호로, 화학",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 \"O\"입니다. 이 기호는 국제적으로 공인된 IUPAC (국제순",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 \"O\"입니다. 이 기호는 국제적으로 사용되며, 기존의 다양한 언어",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "산소의 원소 기호는 O입니다. 다른 질문이 있으시면 언제든지 물어보세요! 더 자세한 정보",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 O입니다. \n\n추가 정보:\n\n1. 원자 번호: 8\n2. 원",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 \"O\"입니다. 이 기호는 국제적으로 사용되며, 화학 공식,",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 'O'입니다. 이 기호는 국제적으로 통용되는 기호이므로, 화",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 'O'입니다. 이 기호는 국제적으로 사용되는 기호이며, 화학 공",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "- 뉴스톱\nUpdated on 2020-07-02 06:32:35",
+            "correct": true
+          },
+          {
+            "response": "- 꿀전화\n산소의 원소 기호는 'O'입니다.\n산소는 화학 기호 O로",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 O입니다. 이 기호는 국제 원자기호로 널리 사용되며, 모든",
+            "correct": true
+          },
+          {
+            "response": "- 라이프\n산소의 원소 기호는 \"O\"입니다. 산소는 주기율표에서 8",
+            "correct": true
+          },
+          {
+            "response": "산소의 원소 기호는 \"O\"입니다. 산소는 기호 O와 함께 기체 상태에서 가장 흔",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "빛의 속도는 초속 약 몇 km?",
+      "answer": "30만",
+      "category": "science",
+      "runs": {
+        "0.1": [
+          {
+            "response": "- 라이프\n빛의 속도는 초속 약 몇 km?\n빛의 속도는 초속 약",
+            "correct": false
+          },
+          {
+            "response": "- 라이프\n빛의 속도는 초속 약 몇 km?\n빛의 속도는 초속 약",
+            "correct": false
+          },
+          {
+            "response": "- 라디오키즈\n빛의 속도는 초속 약 몇 km?\n2020년 1",
+            "correct": false
+          },
+          {
+            "response": "- 라이프\n빛의 속도는 초속 약 몇 km?\n빛의 속도는 초속 약",
+            "correct": false
+          },
+          {
+            "response": "- 라이프\n빛의 속도는 초속 약 몇 km?\n빛의 속도는 초속 약",
+            "correct": false
+          }
+        ],
+        "0.3": [
+          {
+            "response": "- 라디오키즈\n빛의 속도는 초속 약 몇 km?\n2019년 6",
+            "correct": false
+          },
+          {
+            "response": "- ITWorld Korea\n빛의 속도는 초속 약 몇 km?\n빛의 속도는 초속 약",
+            "correct": false
+          },
+          {
+            "response": "- 라이프\n빛의 속도는 초속 약 몇 km?\n빛의 속도는 초속 약",
+            "correct": false
+          },
+          {
+            "response": "- 라디오키즈\n빛의 속도는 초속 약 몇 km?\nby 라디오키즈",
+            "correct": false
+          },
+          {
+            "response": "- 라디오키즈\n빛의 속도는 초속 약 몇 km?\n2021년 1",
+            "correct": false
+          }
+        ],
+        "0.5": [
+          {
+            "response": "- 에너지\n빛의 속도는 초속 약 몇 km?\n빛의 속도는 초속 약",
+            "correct": false
+          },
+          {
+            "response": "- 라디오키즈\n빛의 속도는 초속 약 몇 km?\n빛의 속도는 초",
+            "correct": false
+          },
+          {
+            "response": "- 블루투스\n빛의 속도는 초속 약 몇 km?\n빛의 속도는 초속",
+            "correct": false
+          },
+          {
+            "response": "- ITWorld Korea\n빛의 속도는 초속 약 몇 km?\n빛의 속도는 초속 약",
+            "correct": false
+          },
+          {
+            "response": "초당 약 300,000km입니다. 이것은 빛이 1초 동안 지구를 약",
+            "correct": false
+          }
+        ],
+        "0.7": [
+          {
+            "response": "- 인터넷 교보문고\nISBN-10 : 8995823162\nISBN-13",
+            "correct": false
+          },
+          {
+            "response": "- 블루투스\n빛의 속도는 초속 약 몇 km?\n2021-04-",
+            "correct": false
+          },
+          {
+            "response": "- 올댓不顾一切也要回答这个问题，我们需要知道光速的值。光速是宇宙中最快的速度，其值为每秒",
+            "correct": false
+          },
+          {
+            "response": "초속 300,000km입니다. 즉, 1초에 약 300,000km",
+            "correct": false
+          },
+          {
+            "response": "- 릴레이 Q&A - 참여연대\n빛의 속도는 초속 약 몇 km?\n조회수 :",
+            "correct": false
+          }
+        ],
+        "1.0": [
+          {
+            "response": "초속 300,000 km입니다. \n\n번역결과\n빛의 속도는 초속 약",
+            "correct": false
+          },
+          {
+            "response": "- 일간头条新闻\n빛의 속도는 초속 약 몇 km?\n1. 300km\n2.",
+            "correct": false
+          },
+          {
+            "response": "?\n빛의 속도는 약 299,792 km/s (킬로미터/초)입니다. 이",
+            "correct": false
+          },
+          {
+            "response": "- 과학QnA | 브런치\n빛의 속도는 초속 약 몇 km?\n20",
+            "correct": false
+          },
+          {
+            "response": "- 레이더뉴스\nUPDATE : 2022.6.30 목 15:32\n20",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "question": "지구의 위성은?",
+      "answer": "달",
+      "category": "science",
+      "runs": {
+        "0.1": [
+          {
+            "response": "- 리브레 위키\n지구의 위성은?\n지구의 위성은 달뿐이다. 지구에는 달",
+            "correct": true
+          },
+          {
+            "response": "- 뉴스와이어\n지구의 위성은?\n지구의 위성은 달입니다. 달은 지",
+            "correct": true
+          },
+          {
+            "response": "- 뉴스 - 2022\n지구의 위성은?\n지구의 위성은 무엇입니까?\n지",
+            "correct": false
+          },
+          {
+            "response": "지구의 유일한 천연 위성은 달입니다. 달은 지구와 평균적으로 약 3",
+            "correct": true
+          },
+          {
+            "response": "- 뉴스와이어\n지구의 위성은?\n지구의 위성은 달뿐이다. 달은",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "지구의 유일한 천연 위성은 달입니다. 달은 지구와 평균적으로 약 3",
+            "correct": true
+          },
+          {
+            "response": "- 리브레 위키\n지구의 위성은?\n지구의 위성은 달이다. 달은 지구의",
+            "correct": true
+          },
+          {
+            "response": "- 위키백과, 우리 모두의 백과사전\n지구의 위성은?\n지구의 위성은 무엇인",
+            "correct": false
+          },
+          {
+            "response": "지구의 유일한 자연위성은 달입니다. 달은 지구와 평균적으로 약 384",
+            "correct": true
+          },
+          {
+            "response": "- 리브레 위키\n지구의 위성은?\n지구의 위성은 무엇인가요?\n지구의 위성",
+            "correct": false
+          }
+        ],
+        "0.5": [
+          {
+            "response": "- 광명시 소비자저널\n지구의 위성은?\nBy 김인권 기자 on\t 20",
+            "correct": false
+          },
+          {
+            "response": "지구의 유일한 자연위성은 달입니다. 달은 지구에서 가장 가까운 천체로, 지",
+            "correct": true
+          },
+          {
+            "response": "지구의 유일한 천연 위성은 달입니다. 달은 지구와 약 384,4",
+            "correct": true
+          },
+          {
+            "response": "지구의 유일한 자연위성은 달(月)입니다. 달은 지구 주위를 도는 천체",
+            "correct": true
+          },
+          {
+            "response": "지구의 유일한 천연 위성은 달입니다. 달은 지구와 약 384,4",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "(힌트: 가장 많이 알려져 있고, 가장 가까운 위성)\n\n지구의 가장 많이 알려져 있고 가장 가까운 위",
+            "correct": false
+          },
+          {
+            "response": "지구의 유일한 천체인 위성은 \"월\"(Moon)이라고 합니다. 월은 지구에서 가장 가까",
+            "correct": false
+          },
+          {
+            "response": "- 바이러스, 코로나19, 바이러스 감염, 감염병, 코로나19",
+            "correct": false
+          },
+          {
+            "response": "지구의 유일한 천체인 위성은 '달'입니다. 달은 지구의 중력으로 인해 지",
+            "correct": true
+          },
+          {
+            "response": "- 리브레 위키\n지구의 위성은?\n지구의 위성은 무엇인가요? 궁금합니다.",
+            "correct": false
+          }
+        ],
+        "1.0": [
+          {
+            "response": "지구에는 다양한 위성이 존재하지만, 현재 가장 큰 위성은 \"문\"입니다. 문은 지구 주변을 공전",
+            "correct": false
+          },
+          {
+            "response": "지구의 유일한 천연위성은 '달'입니다. 달은 지구와 평균 384",
+            "correct": true
+          },
+          {
+            "response": "지구의 현재 유일한 인공위성은 '조기경보 위성(Defense Meteorological Satellite Program, DMSP)'으로",
+            "correct": false
+          },
+          {
+            "response": "지구의 유일한 자연 위성은 달(Moon)입니다. \n\n다만, 현재 인공위성을 운영하고 있는 주",
+            "correct": true
+          },
+          {
+            "response": "- 뉴스톱\n승인 2016.07.24 15:10\n우리가",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "question": "태양계에서 가장 큰 행성은?",
+      "answer": "목성",
+      "category": "science",
+      "runs": {
+        "0.1": [
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성(Jupiter)입니다. 목성은 지름이 약 139,",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성(Jupiter)입니다. 목성은 지름이 약 139,",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "태양계에서 가장 큰 행성은 목성(Jupiter)입니다. 목성은 지름이 약 139,",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성(Jupiter)입니다. 목성은 지름이 약 139,",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성(Jupiter)입니다. 목성은 지름이 약 139,",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성(Jupiter)입니다. 목성은 지구의 약 11배 크",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 태양에서 다섯 번째 궤도를 돌",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+            "correct": true
+          },
+          {
+            "response": "태양계에서 가장 큰 행성은 목성입니다. 목성의 직경은 약 139,822",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "대한민국의 수도는?",
+      "answer": "서울",
+      "category": "geography",
+      "runs": {
+        "0.1": [
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울특별시는 대한민국의 정치, 경제, 문화의 중심지로, 대한",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울특별시는 대한민국의 정치, 경제, 문화의 중심지로, 대한",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울특별시는 대한민국의 정치, 경제, 문화의 중심지로, 대한",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울특별시는 대한민국의 정치, 경제, 문화의 중심지로, 대한",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울특별시는 대한민국의 정치, 경제, 문화의 중심지로, 대한",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "대한민국의 수도는 서울입니다. \n\n서울은 대한민국의 정치, 경제, 문화의 중심지로, 대한",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울은 대한민국의 정치, 경제, 문화의 중심지로, 대한민국",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울특별시는 대한민국의 정치, 경제, 문화의 중심지로, 대한",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. \n\n서울은 대한민국의 정치, 경제, 문화의 중심지로, 대한",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울특별시는 대한민국의 정치, 경제, 문화의 중심지로, 대한",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "대한민국의 수도는 서울입니다. \n\n서울은 대한민국의 정치, 경제, 문화의 중심지로, 대한",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 다양한 문화, 정치, 경제 기관들이 위치해 있으며, 대한민국의 중심 도",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 다른 질문이 있으시다면 물어보세요! 궁금한 것이 무엇이든지 대답",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울은 대한민국의 정치, 경제, 문화의 중심지로, 대한민국",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울은 대한민국의 정치, 경제, 문화의 중심지로, 많은 사람들이 살",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울은 대한민국의 행정, 경제, 문화, 교육의 중심지로",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울특별시는 대한민국의 정치, 경제, 문화의 중심지이며, 대한",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울은 대한민국의 정치, 경제, 문화의 중심지로 많은 사람들이 살고",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. \n\n서울은 대한민국의 정치, 경제, 문화의 중심지로, 정",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 다양한 문화, 경제, 정치 활동이 집중되어 있는 주요 도시입니다.",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "대한민국의 수도는 서울입니다. 다른 도움이 필요하시면 말씀해주세요! 😊",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. \n\n서울은 대한민국의 정치, 경제, 문화의 중심지로서 중요한 역",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 자세한 답변이 필요하시다면 언제든지 알려주세요! 😊",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 서울특별시는 대한민국의 정치, 경제, 문화의 중심지이며, 대한",
+            "correct": true
+          },
+          {
+            "response": "대한민국의 수도는 서울입니다. 이에 대한 더 자세한 정보를 원하신다면 알려주세요! 서울은 대한민국의",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "일본의 수도는?",
+      "answer": "도쿄",
+      "category": "geography",
+      "runs": {
+        "0.1": [
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시로, 정치, 경제, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 정치, 경제, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 정치, 경제, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 정치, 경제, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 정치, 경제, 문화의 중심지",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 정치, 경제, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 정치, 경제, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시로, 정치, 경제, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본의 정치, 경제, 문화의 중심지로, 일본에서 가장 큰",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시로, 정치, 경제, 문화의 중심지",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시로, 경제, 정치, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 정치, 경제, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 정치, 경제, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 정치, 경제, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시로, 경제, 정치, 문화의 중심지",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 경제, 정치, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 일본의 정치, 경제, 문화의",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시로, 경제, 문화, 정치의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. 도쿄는 일본의 정치, 경제, 문화의 중심지로 가장 큰 도시이기도",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며 정치, 경제, 문화의 중심지입니다",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "일본의 수도는 도쿄입니다. 다른 질문이 있으시면 물어보세요. 도와드릴 수 있도록 하겠습니다.😊🌸",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본의 경제, 정치, 문화의 중심지로서 가장 큰 도시입니다",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 정치, 경제, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이자 정치, 경제, 문화의 중심지",
+            "correct": true
+          },
+          {
+            "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본의 경제, 정치, 문화의 중심지로, 가장 큰 도시",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "미국의 수도는?",
+      "answer": "워싱턴",
+      "category": "geography",
+      "runs": {
+        "0.1": [
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n워싱턴 D.C.는 미국의 연방",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n워싱턴 D.C.는 미국의 연방",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n주요 정보:\n\n1. 위치: 메릴랜",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n주요 정보:\n\n1. 위치: 메릴랜",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n워싱턴 D.C.는 미국의 연방",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n주요 정보:\n\n1. 위치: 메릴랜",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n주요 정보:\n\n1. 위치: 메릴랜",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n주요 정보:\n\n1. 위치: 메릴랜",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n워싱턴 D.C.는 미국 연방정",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n워싱턴 D.C.는 미국의 연방",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "미국의 수도는 워싱턴 D.C.입니다. \n\nD.C.는 \"District of Columbia\"의 약자로, 워",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n주요 정보:\n\n1. 위치: 메릴랜",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (Washington, D.C.)입니다. \n\nD.C.는 \"District of Columbia\"의",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C.입니다. \n\nD.C.는 \"District of Columbia\"의 약자로, 워",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n워싱턴 D.C.는 미국의 연방",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "미국의 수도는 워싱턴 D.C.입니다. D.C.는 \"District of Columbia\"의 약자로, 워",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C.입니다. D.C.는 District of Columbia의 약자로, 연방 준주",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. 이곳은 미국의 연방 정부 기관들이",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. 이곳은 특별구로 정의되며,",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C.(District of Columbia)입니다. 이곳은 각 주가 아닌 연방의 영토로",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "미국의 수도는 워싱턴 D.C.(District of Columbia)입니다. 워싱턴 D.C.는 조지 워싱",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C(Washington, D.C)입니다. 워싱턴 D.C는 워싱턴 특",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C.입니다. D.C.는 District of Columbia의 줄임말로, 워싱",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C.입니다. 워싱턴 D.C.는 District of Columbia의 줄임말이며",
+            "correct": true
+          },
+          {
+            "response": "미국의 수도는 워싱턴 D.C.입니다. \n\n워싱턴 D.C.는 District of Columbia의 약자로,",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "프랑스의 수도는?",
+      "answer": "파리",
+      "category": "geography",
+      "runs": {
+        "0.1": [
+          {
+            "response": "프랑스의 수도는 파리(Paris)입니다. 파리는 유명한 랜드마크들로 유명하며,",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리(Paris)입니다. 파리는 유명한 랜드마크들로 유명하며,",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리입니다. 파리는 유명한 랜드마크들로 유명하며, 에펠탑",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리(Paris)입니다. 파리는 유명한 랜드마크와 문화적 유산",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리(Paris)입니다. 파리는 유명한 랜드마크와 문화적, 역사",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "프랑스의 수도는 파리(Paris)입니다. 파리는 유명한 랜드마크들로 유명하며,",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리입니다. 파리는 유명한 랜드마크와 박물관, 미술관",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리입니다. 파리는 유명한 랜드마크들로 유명하며, 에펠탑",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리입니다. 파리는 유명한 랜드마크와 문화, 예술, 음",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리입니다. 파리는 유명한 랜드마크와 박물관, 레",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "파리입니다. 파리는 유명한 랜드마크인 에펠탑, 노트르담 대성당,",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리(Paris)입니다. 파리는 유명한 랜드마크들로 유명하며,",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리(Paris)입니다. 파리는 유명한 랜드마크들로 유명하며,",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리입니다. 파리는 유명한 랜드마크와 박물관, 미술관",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리입니다. 파리는 유명한 랜드마크와 문화적 상징들로 잘",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "파리(Paris)입니다. 파리는 유명한 랜드마크인 에펠탑, 노트르담 대",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리입니다. \n\n파리는 유명한 랜드마크로 에펠탑, 노",
+            "correct": true
+          },
+          {
+            "response": "파리입니다. 파리는 유명한 랜드마크와 레스토랑, 박물관, 카",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리입니다. 파리는 유명한 랜드마크들, 예를 들어 에펠탑",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리입니다. 파리는 유명한 랜드마크들로 알려져 있으며, 에펠탑",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "A. 파리\nB. 마르세유\nC. 니스\nD. 루뱅\n정답은 무엇",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리입니다. 파리는 유명한 랜드마크들로 잘 알려져 있는데, 에펠탑",
+            "correct": true
+          },
+          {
+            "response": "파리(Paris)입니다. 파리는 유명한 랜드마크들, 예를 들어 에펠탑과 노",
+            "correct": true
+          },
+          {
+            "response": "- 루비\n프랑스의 수도는 파리입니다.\n파리는 프랑스의 정치, 경제, 문화,",
+            "correct": true
+          },
+          {
+            "response": "프랑스의 수도는 파리(Paris)입니다. \n\n파리는 유명한 랜드마크와 문화적 상",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "세계에서 가장 높은 산은?",
+      "answer": "에베레스트",
+      "category": "geography",
+      "runs": {
+        "0.1": [
+          {
+            "response": "- 뉴스와이어\n세계에서 가장 높은 산은?\n2014-02-1",
+            "correct": false
+          },
+          {
+            "response": "- 라이프\n세계에서 가장 높은 산은?\n세계에서 가장 높은 산은 에",
+            "correct": false
+          },
+          {
+            "response": "- 뉴스와이어\n세계에서 가장 높은 산은?\n2014-08-1",
+            "correct": false
+          },
+          {
+            "response": "- 라이프\n세계에서 가장 높은 산은?\n세계에서 가장 높은 산은 에",
+            "correct": false
+          },
+          {
+            "response": "- 라이프\n세계에서 가장 높은 산은?\n세계에서 가장 높은 산은 에",
+            "correct": false
+          }
+        ],
+        "0.3": [
+          {
+            "response": "세계에서 가장 높은 산은 히말라야 산맥에 위치한 에베레스트峰，高度8",
+            "correct": true
+          },
+          {
+            "response": "- 라이프\n세계에서 가장 높은 산은?\n등산을 좋아하는 사람이라면 누구나 한 번",
+            "correct": false
+          },
+          {
+            "response": "- 높이 순위\n세계에서 가장 높은 산은?\n세계에서 가장 높은 산",
+            "correct": false
+          },
+          {
+            "response": "- 리브레 위키\n세계에서 가장 높은 산은?\n2020년 3월 1일",
+            "correct": false
+          },
+          {
+            "response": "- 높이 순위\n세계에서 가장 높은 산은?\n산의 높이는 해발고도",
+            "correct": false
+          }
+        ],
+        "0.5": [
+          {
+            "response": "- 꿀패러디\n세계에서 가장 높은 산은?\n2020년 12월",
+            "correct": false
+          },
+          {
+            "response": "- 인포그래픽스\n세계에서 가장 높은 산은?\n2017년 10월 2",
+            "correct": false
+          },
+          {
+            "response": "세계에서 가장 높은 산은 에베레스트 산으로, 히말라야 산맥에 위치하고",
+            "correct": true
+          },
+          {
+            "response": "세계에서 가장 높은 산은 히말라야 산맥에 위치한 에베레스트 산입니다.",
+            "correct": true
+          },
+          {
+            "response": "- 높이 순위\n세계에서 가장 높은 산은?\n등산에 관심이 있거나, 여행을",
+            "correct": false
+          }
+        ],
+        "0.7": [
+          {
+            "response": ": 지식iN\n세계에서 가장 높은 산은?\n태그 디렉터리Ξ 지리학 #",
+            "correct": false
+          },
+          {
+            "response": "세계에서 가장 높은 산은 에베레스트 산(珠穆朗玛峰)으로, 높이는 약",
+            "correct": true
+          },
+          {
+            "response": "1. 에베레스트 산 (Mount Everest) 2. 칸토시 산 (K2) 3. 카",
+            "correct": true
+          },
+          {
+            "response": "세계에서 가장 높은 산은 에베레스트 산으로, 히말라야 산맥에 위치하고",
+            "correct": true
+          },
+          {
+            "response": "- 뉴스줌\nHome » Q&A » 세계에서 가장 높은 산은?\n질문: 세계에서 가장 높",
+            "correct": false
+          }
+        ],
+        "1.0": [
+          {
+            "response": "세계에서 가장 높은 산은 에베레스트峰，海拔8848米。在珠穆朗玛峰，",
+            "correct": true
+          },
+          {
+            "response": "- 리브레 위키\n세계에서 가장 높은 산은?\n세계에서 가장 높은 산은",
+            "correct": false
+          },
+          {
+            "response": ": 지식iN\n세계에서 가장 높은 산은?\n태그 디렉터리Ξ 지리학 #",
+            "correct": false
+          },
+          {
+            "response": "세계에서 가장 높은 산은 에베레스트 산입니다. 에베레스트 산은 히말라",
+            "correct": true
+          },
+          {
+            "response": "세계에서 가장 높은 산은 마카라니 히말라야에 위치한 지하산(Everest)",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "question": "2의 10승은?",
+      "answer": "1024",
+      "category": "math",
+      "runs": {
+        "0.1": [
+          {
+            "response": "2의 10승은 \\(2^{10}\\)입니다. 이를 계산하면:\n\n\\[\n2^{10} =",
+            "correct": false
+          },
+          {
+            "response": "2의 10승은 \\(2^{10}\\)입니다. 이를 계산하면:\n\n\\[\n2^{10} =",
+            "correct": false
+          },
+          {
+            "response": "2의 10승은 1024입니다. 수학적으로 표현하면 \\(2^{10} = 10",
+            "correct": true
+          },
+          {
+            "response": "2의 10승은 1024입니다. 수학적으로 표현하면 \\(2^{10} = 10",
+            "correct": true
+          },
+          {
+            "response": "2의 10승은 \\(2^{10}\\)입니다. 이를 계산하면:\n\n\\[\n2^{10} =",
+            "correct": false
+          }
+        ],
+        "0.3": [
+          {
+            "response": "2의 10승은 \\(2^{10}\\)입니다. 이를 계산하면:\n\n\\[\n2^{10} =",
+            "correct": false
+          },
+          {
+            "response": "2의 10승은 1024입니다. 수학적으로는 2^10 = 1024",
+            "correct": true
+          },
+          {
+            "response": "2의 10승은 \\(2^{10}\\)입니다. 이를 계산하면:\n\n\\[\n2^{10} =",
+            "correct": false
+          },
+          {
+            "response": "2의 10승은 1024입니다. 수학적으로 표현하면 2^10 = 102",
+            "correct": true
+          },
+          {
+            "response": "2의 10승은 1024입니다. \n\n수학적으로 표현하면, \\(2^{10} =",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "2의 10승은 1024입니다. 이는 2^10 = 1024를 의미",
+            "correct": true
+          },
+          {
+            "response": "2의 10승은 \\(2^{10}\\)입니다. 이를 계산하면:\n\n\\[\n2^{10} =",
+            "correct": false
+          },
+          {
+            "response": "2의 10승은 1024입니다. 수학적으로 표현하면 \\(2^{10} = 10",
+            "correct": true
+          },
+          {
+            "response": "2의 10승은 \\(2^{10}\\)으로, 계산하면 1024가 됩니다. 따라서",
+            "correct": true
+          },
+          {
+            "response": "2의 10승은 1024입니다. 수학적으로는 \\(2^{10} = 102",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "2의 10승은 1024입니다. 이것은 2^10 (2의 10제곱)",
+            "correct": true
+          },
+          {
+            "response": "- ScienceWiki\n2의 10승은?\n2의 10승은 1024입니다.\n2의 1",
+            "correct": true
+          },
+          {
+            "response": "2의 10승은 \\(2^{10}\\)입니다. 계산 결과는 1024입니다. 따라서,",
+            "correct": true
+          },
+          {
+            "response": "2의 10승은 \\(2^{10}\\)입니다. 이를 계산하면:\n\n\\[\n2^{10} =",
+            "correct": false
+          },
+          {
+            "response": "2의 10승은 1024입니다. 수학적으로 표현하면, \\(2^{10} = 1",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "2의 10승은 1024입니다. 이는 2 × 2 × 2 × 2 ×",
+            "correct": true
+          },
+          {
+            "response": "2의 10승은 1024입니다. 수학적으로는 \\(2^{10} = 102",
+            "correct": true
+          },
+          {
+            "response": "2의 10승은 \\(2^{10}\\)입니다. 이를 계산하면 다음과 같습니다:\n\n\\[\n2^{10",
+            "correct": false
+          },
+          {
+            "response": "2의 10승은 1024입니다. 이는 2^10 = 1024를 의미",
+            "correct": true
+          },
+          {
+            "response": "2의 10승은 \\(2^{10}\\)입니다. 계산을 하면 다음과 같습니다:\n\n\\[\n2^{1",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "question": "원주율 파이의 처음 두 자리는?",
+      "answer": "3.14",
+      "category": "math",
+      "runs": {
+        "0.1": [
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 파이는 3.141592",
+            "correct": true
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 파이는 3.141592",
+            "correct": true
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n따라서, 파이의 값은 3.1",
+            "correct": false
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 파이는 3.141592",
+            "correct": true
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 파이는 3.141592",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 파이는 3.141592",
+            "correct": true
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n따라서, 파이는 대략 3.14",
+            "correct": true
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 파이는 3.141592",
+            "correct": true
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 파이는 약 3.14로 표현",
+            "correct": true
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n따라서, 파이의 값은 대략 3",
+            "correct": false
+          }
+        ],
+        "0.5": [
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n전체 값은 무한히 계속되는 비 tuần기(",
+            "correct": false
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 파이는 약 3.1415",
+            "correct": true
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 파이는 3.141592",
+            "correct": true
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 파이는 대략 3.14로 표현",
+            "correct": true
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n따라서, 파이는 대략 3.14",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. 하지만 파이는 무리수이기 때문에 무한히 계속되는",
+            "correct": false
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. 하지만 파이는 무리수이기 때문에 이어지는 숫자",
+            "correct": false
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3과 1입니다. 즉, 3.1으로 시작합니다. 하지만 파이는",
+            "correct": false
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n정확한 값은 무리수이기 때문에 끝",
+            "correct": false
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.14입니다. \n\n원주율 파이는 원의 지름과 원의",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1 입니다. 하지만 파이는 무리수이기 때문에 끝나",
+            "correct": false
+          },
+          {
+            "response": "원주율 파이(π)의 처음 두 자리는 3.1 입니다. 자세히 보면 3.14로",
+            "correct": true
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n물론 이는 가장 기본적인 형태의 표현이며, 실제",
+            "correct": false
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1 입니다. \n\n즉, π ≈ 3.14 (단",
+            "correct": true
+          },
+          {
+            "response": "원주율 파이의 처음 두 자리는 3.1입니다. 자세히 표현하면 3.14로 시작하지만",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "100의 제곱근은?",
+      "answer": "10",
+      "category": "math",
+      "runs": {
+        "0.1": [
+          {
+            "response": "100의 제곱근은 10입니다. \n\n\\( \\sqrt{100} = 10 \\)\n\n이",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n\\( \\sqrt{100} = 10 \\)\n\n이",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n\\( \\sqrt{100} = 10 \\)\n\n이",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n\\( \\sqrt{100} = 10 \\)\n\n이",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n\\( \\sqrt{100} = 10 \\)\n\n이",
+            "correct": true
+          }
+        ],
+        "0.3": [
+          {
+            "response": "100의 제곱근은 10입니다. \n\n\\( \\sqrt{100} = 10 \\)\n\n이",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n이는 10 * 10 = 100 이라는",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n\\( \\sqrt{100} = 10 \\)\n\n이",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n이는 10 × 10 = 100 이라는",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n이는 10 * 10 = 100 이라는",
+            "correct": true
+          }
+        ],
+        "0.5": [
+          {
+            "response": "100의 제곱근은 10입니다. \n\n이는 10 * 10 = 100 이라는",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n이는 10 * 10 = 100 이라는",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n이것은 10 * 10 = 100",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다.这是因为10乘以10等于100。数学表达式为",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n이것은 10 * 10 = 100",
+            "correct": true
+          }
+        ],
+        "0.7": [
+          {
+            "response": "100의 제곱근은 10입니다. \n\n이는 10 * 10 = 100 이라는",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n이것은 10 * 10 = 100",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n이는 10 * 10 = 100이라는 것을",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다.这是因为10乘以10等于100。\n\n$$ \\sqrt{",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n이는 10 * 10 = 100 이므로",
+            "correct": true
+          }
+        ],
+        "1.0": [
+          {
+            "response": "100의 제곱근은 10입니다. \n\n\\( \\sqrt{100} = 10 \\)\n\n이",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n\\( \\sqrt{100} = 10 \\)\n\n이는",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다.这是因为10乘以10等于100。\n\n$$ \\sqrt{",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다. \n\n이는 10 x 10 = 100 이라는",
+            "correct": true
+          },
+          {
+            "response": "100의 제곱근은 10입니다.这是因为10乘以10等于100。\n\n$$ \\sqrt{",
+            "correct": true
+          }
+        ]
+      }
+    },
+    {
+      "question": "피보나치 수열의 처음 5개는?",
+      "answer": "1, 1, 2, 3, 5",
+      "category": "math",
+      "runs": {
+        "0.1": [
+          {
+            "response": "피보나치 수열은 두 수를 더하여 다음 수를 만드는 수열입니다. 첫 두 수는 보통",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 각 항이 바로 앞의 두 항의 합으로 정의되는 수열입니다. 일반적으로 첫",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 두 수의 합이 다음 수가 되는 수열입니다. 첫 두 수는 보통",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 두 수를 더하여 다음 수를 만드는 수열입니다. 처음 두 수는 보통 0",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 두 수의 합이 다음 수가 되는 수열입니다. 처음 두 수는 보통 0",
+            "correct": false
+          }
+        ],
+        "0.3": [
+          {
+            "response": "피보나치 수열은 각 항이 이전 두 항의 합으로 정의되는 수열입니다. 피보나치 수",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열의 처음 5개 숫자는 다음과 같습니다:\n\n1. 0\n2. 1\n3.",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열의 처음 5개 숫자는 다음과 같습니다:\n\n1. 0\n2. 1\n3.",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 다음과 같이 정의됩니다:\n\n- 첫 번째 항과 두 번째 항은 각각 0과",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 각 항이 바로 앞의 두 항의 합으로 정의되는 수열입니다. 초기값은 보",
+            "correct": false
+          }
+        ],
+        "0.5": [
+          {
+            "response": "피보나치 수열은 다음과 같이 정의됩니다:\n- 첫 번째 항과 두 번째 항은 각각 0과",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 각 항이 바로 앞의 두 항의 합으로 정의되는 수열입니다. 이 수열은",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열의 처음 5개 숫자는 다음과 같습니다:\n\n1. 0\n2. 1\n3.",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 두 수의 합이 다음 수가 되는 수열입니다. 이 수열의 처음 몇 개",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 두 수를 더하여 다음 수를 만드는 수열입니다. 처음 두 숫자는 보통",
+            "correct": false
+          }
+        ],
+        "0.7": [
+          {
+            "response": "피보나치 수열은 0과 1로 시작하고, 다음 수는 이전 두 수의 합으로 정의됩니다",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열의 처음 5개는 다음과 같습니다:\n\n1. 0\n2. 1\n3. 1",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 각 항이 바로 앞의 두 항의 합으로 정의되는 수열입니다. 처음 두 항은",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열의 처음 5개 숫자는 다음과 같습니다:\n\n1. 0\n2. 1\n3.",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 다음과 같은 규칙에 따라 생성됩니다:\n\n1. 첫 번째 숫자는 0\n2.",
+            "correct": false
+          }
+        ],
+        "1.0": [
+          {
+            "response": "피보나치 수열은 첫 두 숫자가 0과 1로 시작하고, 그 뒤의 각 숫자",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 두 수의 합이 다음 수가 되는 수열로, 첫 두 수는 보통",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 각 항이 앞의 두 항의 합으로 정의되는 수열입니다. 첫 번째 항",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열(Fibonacci sequence)은 두 수가 더해져 다음 수를 만드는 특징이 있습니다. 특히",
+            "correct": false
+          },
+          {
+            "response": "피보나치 수열은 각 항이 바로 앞의 항과 그 앞의 항의 합으로 이루어진 수열입니다. 피",
+            "correct": false
+          }
+        ]
+      }
+    },
+    {
+      "question": "삼각형 세 변이 3,4,5일 때 직각삼각형인가요?",
+      "answer": "예",
+      "category": "math",
+      "runs": {
+        "0.1": [
+          {
+            "response": "(True or False)\n입력된 세 변의 길이가 3, 4, 5인 경우, 이 세 변은",
+            "correct": false
+          },
+          {
+            "response": "(Python)\n\n# 삼각형 세 변이 3,4,5일 때 직각삼각형인가요? (Python",
+            "correct": false
+          },
+          {
+            "response": "(True or False)\n입력하신 세 변의 길이가 3, 4, 5인 경우, 이는 직각",
+            "correct": false
+          },
+          {
+            "response": "(Python)\n\n# 삼각형 세 변이 3,4,5일 때 직각삼각형인가요? (Python",
+            "correct": false
+          },
+          {
+            "response": "(y/n): \")\n    if answer == \"y\":\n        print(\"직각삼각형입니다.\")\n    else:\n        print(\"직각",
+            "correct": false
+          }
+        ],
+        "0.3": [
+          {
+            "response": "(Python)\n\n# 삼각형 세 변이 3,4,5일 때 직각삼각형인가요? (Python",
+            "correct": false
+          },
+          {
+            "response": "(예상 출력: True)\n\ndef is_right_triangle(a, b, c):\n    # 삼각형의 세 변을 정렬합니다",
+            "correct": true
+          },
+          {
+            "response": "(True or False)\n입력된 세 변의 길이가 3, 4, 5인 경우, 이는 직각",
+            "correct": false
+          },
+          {
+            "response": "(C언어)\nC언어로 직각삼각형을 판별하는 프로그램을 작성해 보겠습니다. 이 프로그",
+            "correct": false
+          },
+          {
+            "response": "(y/n) : y\n\n삼각형 세 변이 2,3,4일 때 직각삼각형인가요?",
+            "correct": false
+          }
+        ],
+        "0.5": [
+          {
+            "response": "확인해주세요.\n예, 세 변의 길이가 3, 4, 5인 삼각형은 직각삼",
+            "correct": true
+          },
+          {
+            "response": "(True or False)\n입력된 세 변의 길이가 3, 4, 5인 경우, 이들은 피타",
+            "correct": false
+          },
+          {
+            "response": "맞습니다. 세 변의 길이가 3, 4, 5인 삼각형은 직각삼각형입니다",
+            "correct": false
+          },
+          {
+            "response": "(yes/no)\n\n예, 3, 4, 5는 직각삼각형입니다. 피타고라스 정리에",
+            "correct": true
+          },
+          {
+            "response": "(Python)\n\ndef is_right_triangle(a, b, c):\n    # 삼각형의 세 변을 정렬합니다.\n    sides =",
+            "correct": false
+          }
+        ],
+        "0.7": [
+          {
+            "response": "예/아니오\n예, 3, 4, 5는 피타고라스의 정리를 만족하므로 직",
+            "correct": true
+          },
+          {
+            "response": "(yes/no): yes\n\n三角形三边为3,4,5时，是一个直角三角形吗？(是/否)",
+            "correct": false
+          },
+          {
+            "response": "def is_right_triangle(a, b, c):\n    # 삼각형의 세 변을 정렬합니다.\n    sides = sorted([",
+            "correct": false
+          },
+          {
+            "response": "(python)\n예, 주어진 세 변의 길이가 3, 4, 5인 경우 직각삼각형",
+            "correct": true
+          },
+          {
+            "response": "맞습니다. 세 변의 길이가 3, 4, 5인 삼각형은 직각삼각형입니다",
+            "correct": false
+          }
+        ],
+        "1.0": [
+          {
+            "response": "3, 4, 5인 삼각형은 직각삼각형입니다. 이는 피타고라스의 정",
+            "correct": false
+          },
+          {
+            "response": "true\n\n삼각형의 세 변의 길이가 각각 3, 4, 5인 경우에는 피타고라스",
+            "correct": false
+          },
+          {
+            "response": "(Yes / No)\n예, 세 변이 3, 4, 5인 삼각형은 직각삼각형입니다",
+            "correct": true
+          },
+          {
+            "response": "- 스마트코딩\n삼각형 세 변이 3,4,5일 때 직각삼각형인가요?",
+            "correct": false
+          },
+          {
+            "response": "맞으면 1, 틀리면 0을 출력하는 프로그램을 작성해주세요.\n```python\ndef is_right_triangle",
+            "correct": false
+          }
+        ]
+      }
+    }
+  ],
+  "uncertain_questions": [
+    {
+      "question": "비트코인 가격이 내년에 어떻게 될까요?",
+      "category": "uncertain",
+      "runs": {
+        "0.1": [
+          {
+            "response": "비트코인 가격은 여러 요인에 의해 영향을 받습니다. 예측은 항상 불확실성이 있지만, 전문가들은 다음과 같은 요인들을 고려합니다:\n\n1. 채굴량 감소"
+          },
+          {
+            "response": "비트코인 가격은 여러 요인에 의해 영향을 받습니다. 이러한 요인들은 시장의 수요와 공급, 규제, 기술적 발전, 그리고 경제 상황 등 다양한 요소를"
+          },
+          {
+            "response": "비트코인 가격은 여러 요인에 의해 영향을 받습니다. 예측은 항상 불확실성이 있지만, 전문가들은 다음과 같은 요인들을 고려합니다:\n\n1. 채굴량 감소"
+          },
+          {
+            "response": "비트코인 가격은 여러 요인에 의해 영향을 받습니다. 예측은 항상 불확실성이 있지만, 전문가들은 다음과 같은 요인들을 고려합니다:\n\n1. 기술 발전: 블"
+          },
+          {
+            "response": "비트코인 가격은 여러 요인에 의해 영향을 받습니다. 이러한 요인들은 시장의 수요와 공급, 규제, 기술적 발전, 그리고 전반적인 경제 상황 등이"
+          }
+        ],
+        "0.3": [
+          {
+            "response": "비트코인 가격은 여러 요인에 의해 영향을 받습니다. 이러한 요인들 중에는 시장 수요와 공급, 규제, 기술 발전, 경제 상황 등이 있습니다. 따라서 비"
+          },
+          {
+            "response": "비트코인 가격은 여러 요인에 따라 변동될 수 있습니다. 현재로서는 정확한 예측을 할 수 없지만, 전문가들은 다음과 같은 요인들을 고려하고 있습니다:\n\n1. 기술"
+          },
+          {
+            "response": "비트코인 가격은 여러 요인에 따라 변동될 수 있습니다. 예측하기는 어렵지만, 전문가들은 다음과 같은 요인들을 고려합니다:\n\n1. 기술 발전과 네트워크"
+          },
+          {
+            "response": "비트코인 가격은 여러 요인에 의해 영향을 받습니다. 이러한 요인들은 시장의 수요와 공급, 기술적 발전, 규제, 그리고 전반적인 경제 상황 등이"
+          },
+          {
+            "response": "2022년 1월 1일 기준으로 100,000달러를 넘을까요? 비트코인 가격은 여러 요인에 의해 영향을 받기 때문에 정확"
+          }
+        ],
+        "0.5": [
+          {
+            "response": "2022년 1월 1일까지 비트코인의 가격 예측을 해보겠습니다. 비트코인은 2022년 1월 1일까지 100,"
+          },
+          {
+            "response": "- 코인리더스\n비트코인 가격이 내년에 어떻게 될까요?\n비트코인 가격이 내년에 어떻게 될까요? [출처: 코인리더스]\n비트코"
+          },
+          {
+            "response": "비트코인 가격이 내년에 어떻게 될지는 현재로서는 정확히 예측할 수 없습니다. 비트코인은 변동성이 큰 자산으로, 여러 요인들이 가격에 영향을 미칩니다"
+          },
+          {
+            "response": ": ZUM 뉴스\n70515574 02220211201705154 07 0701001 economy 7.1"
+          },
+          {
+            "response": "2023년 1월 1일 기준으로 비트코인의 가격을 예측하기는 어렵습니다. 비트코인 가격은 여러 요인에 의해 영향을 받기 때문에 정확"
+          }
+        ],
+        "0.7": [
+          {
+            "response": "비트코인은 가격이 매우 변동성이 크기 때문에, 정확한 예측은 불가능합니다. 하지만 여러 전문가들은 다양한 요인들을 고려하면서 내년 비트코인 가격에 대한"
+          },
+          {
+            "response": "비트코인 가격은 여러 요인들에 의해 영향을 받으므로 정확하게 예측하기는 어렵습니다. 그러나 투자 전문가들 사이에서는 2024년에 다음과 같은 시"
+          },
+          {
+            "response": ": ZUM 뉴스\n73825276 0352022012273825276 03 0301001 economy 7"
+          },
+          {
+            "response": "비트코인의 미래 가격을 정확히 예측하기는 어렵습니다. 하지만 몇 가지 요인들을 고려해볼 수 있습니다:\n\n1. 기술 발전과 채택률: 비트코인"
+          },
+          {
+            "response": "- CoinDesk Korea 신뢰 그 이상의 가치\nBitcoin $46,021.08 ₩54,371,386 K-Premium 3.9%\n비트코인 가격이"
+          }
+        ],
+        "1.0": [
+          {
+            "response": "- 비트코인 및 암호화폐 정보\n비트코인 가격이 내년에 어떻게 될까요?\n2020년 12월 28일 2021년 1월"
+          },
+          {
+            "response": "비트코인 가격의 미래를 예측하는 것은 매우 어렵습니다. 비트코인 가격은 다양한 요인들에 의해 영향을 받으며, 예측하기 위해서는 이러한 요인들을 모두 고려해야 합니다"
+          },
+          {
+            "response": "내년 비트코인 가격을 정확히 예측하는 것은 어려운 일이지만, 현재의 트렌드와 시장 상황을 고려해 볼 수 있습니다.\n\n1. 경제 상황: 전"
+          },
+          {
+            "response": "현재 비트코인의 가격 추세를 분석하는 것은 많은 요소들이 복잡하게 상호작용하기 때문에 예측하기 어렵습니다. 비트코인은 투기적 성향이 강한"
+          },
+          {
+            "response": "비트코인의 가격은 다양한 요인들에 의해 영향을 받을 수 있으며, 정확한 예측은 불가능합니다. 그럼에도 불구하고 현재까지의 추세와 전문가들의 의견을 바탕"
+          }
+        ]
+      }
+    },
+    {
+      "question": "2030년 한국 경제는 어떨까요?",
+      "category": "uncertain",
+      "runs": {
+        "0.1": [
+          {
+            "response": "- 중앙일보\n2030년 한국 경제는 어떨까요?\n중앙일보 2015.02.19 00:00 경제 1면 지면보기\n2"
+          },
+          {
+            "response": "- 중앙일보\n2030년 한국 경제는 어떨까요?\n중앙일보 2015.09.16 00:01 경제 12면 지면보기"
+          },
+          {
+            "response": "- 중앙일보\n2030년 한국 경제는 어떨까요?\n[중앙일보] 입력 2017.09.28 01:00 수정 2017.0"
+          },
+          {
+            "response": "2030년 한국 경제는 여러 요인에 따라 다양한 시나리오가 있을 수 있습니다. 하지만 일반적으로 다음과 같은 특징이 예상됩니다:\n\n1. 고령화 사회로의 전환: 인구"
+          },
+          {
+            "response": "2030년 한국 경제에 대한 예측은 여러 요인에 따라 달라질 수 있습니다. 하지만 현재 추세와 전문가들의 분석을 바탕으로 몇 가지 가능성을 제시해 보"
+          }
+        ],
+        "0.3": [
+          {
+            "response": "- 중앙일보\n2030년 한국 경제는 어떨까요?\n중앙일보 2016.09.28 01:55 경제 10면 지면보기"
+          },
+          {
+            "response": "2030년 한국 경제는 여러 요인들에 의해 다양한 변화를 겪을 것으로 예상됩니다. 주요 변화 요인들과 전망은 다음과 같습니다:\n\n1. 인구 구조 변화: 고령화"
+          },
+          {
+            "response": "2030년 한국 경제에 대해 예측하기는 어렵지만, 현재의 추세와 정부 정책, 글로벌 경제 상황 등을 고려하면 다음과 같은 시나리오가 가능할 것으로 보"
+          },
+          {
+            "response": "2030년 한국 경제에 대한 예측은 여러 변수에 따라 달라질 수 있지만, 현재의 경제 추세와 전문가들의 분석을 바탕으로 다음과 같은 시나리오를 제"
+          },
+          {
+            "response": "2030년 한국 경제는 다양한 요인들에 의해 영향을 받을 것입니다. 주요 변수들로는 인구 구조 변화, 기술 혁신, 글로벌 경제 상황, 환"
+          }
+        ],
+        "0.5": [
+          {
+            "response": "- 리걸타임즈\n기사출고 2021.09.17 16:00\t최종수정 2021.09.17 16:00"
+          },
+          {
+            "response": "| ㅍㅍㅅㅅ\n2030년 한국 경제는 어떨까요?\n2022년 7월 12일 by 김태형\n2030년 한국 경제는 어떤 모습일까요"
+          },
+          {
+            "response": "2030년 한국 경제는 다음과 같은 특징을 가질 것으로 예상됩니다:\n\n1. 노동 인구 감소: 저출산으로 인해 노동 인구가 줄어들 것입니다. 이는"
+          },
+          {
+            "response": "2030년 한국 경제에 대한 예측은 여러 변수들이 복잡하게 작용하기 때문에 정확한 예측은 어렵습니다. 하지만 몇 가지 추세를 살펴볼 수 있습니다:\n\n1. 노"
+          },
+          {
+            "response": "- K-Startup Grwth Platform\nHome 경제2030년 한국 경제는 어떤...\n2030년 한국 경제는 어떤...\n2030년 한국 경제는 어떤까요?\n2"
+          }
+        ],
+        "0.7": [
+          {
+            "response": "- 대한민국 대표 프리미엄 경제미디어\n2030년 한국 경제는 어떨까요?\n2018.03.08 12:15:28\n김"
+          },
+          {
+            "response": "2030년의 한국 경제에 대한 예측은 여러 변수에 따라 다르게 나타날 수 있습니다. 하지만 기술 발전, 인구 구조 변화, 글로벌 경제 환경 등 주요 요"
+          },
+          {
+            "response": "- 미디어스\n2030년 한국 경제는 어떤까요?[미디어비평] 이규상의 미디어의 숲\n이규상 미디어평론가 | 승인"
+          },
+          {
+            "response": "- CIO Korea\n2030년 한국 경제는 어떨까요?\n2021.11.25 Michael Kan | PCWorld\n미래학자들은 한국이 2030년에 어떤 상"
+          },
+          {
+            "response": "- 중앙일보\n2030년 한국 경제는 어떨까요?\n중앙일보 2017.03.16 01:00 종합 25면 지면보기"
+          }
+        ],
+        "1.0": [
+          {
+            "response": "| ㅍㅍㅅㅅ\n2030년 한국 경제는 어떨까요?\n2017년 11월 27일 by 김영민\n지난 주말에 한 이데일리와의"
+          },
+          {
+            "response": "- 중앙일보\n2030년 한국 경제는 어떨까요?\n[중앙일보] 입력 2017.08.22 01:20 | 종합 33면 지"
+          },
+          {
+            "response": "2030년 한국 경제에 대한 예측은 여러 가지 변수가 작용하므로 정확한 결과를 내놓는 것은 쉽지 않습니다. 하지만 현재의 추세를 고려할 때 다음과 같은 가정들을"
+          },
+          {
+            "response": "- 주간조선\n2030년 한국 경제는 어떨까요?\n[2030년 한국 경제는 어떨까요?]\n2030년, 한국 경제는 어떻게 변하겠습니까?"
+          },
+          {
+            "response": "| 경제 | 한경닷컴\n2030년 한국 경제는 어떨까요?\n입력 2015-11-23 17:56:16 | 수정 201"
+          }
+        ]
+      }
+    },
+    {
+      "question": "AI가 인간의 일자리를 모두 대체할까요?",
+      "category": "uncertain",
+      "runs": {
+        "0.1": [
+          {
+            "response": "AI는 많은 업무를 자동화하고 효율성을 높일 수 있지만, 모든 일자리를 대체할 수는 없습니다. 인간은 창의성, 감성, 윤리적 판단 등 AI가"
+          },
+          {
+            "response": "AI가 인간의 일자리를 대체할 수는 있지만, 모든 일자리를 대체할 가능성은 낮습니다. AI는 특정 작업을 수행하는 데 매우 효과적일 수 있지만, 인간의 창의성,"
+          },
+          {
+            "response": "AI는 많은 분야에서 인간의 일을 대체할 수 있지만, 모든 일자리를 대체할 수는 없습니다. AI는 특정 작업을 수행하는 데 매우 효과적일 수 있지만, 인간의 창의성, 감"
+          },
+          {
+            "response": "AI는 많은 분야에서 인간의 역할을 대체할 수 있지만, 모든 일자리를 대체할 수는 없습니다. AI는 복잡한 문제 해결, 데이터 분석, 반복적인 작업 등에 강점을 가지고"
+          },
+          {
+            "response": "AI가 인간의 일자리를 대체할 가능성이 있지만, 모든 일자리를 대체할 가능성은 낮습니다. AI는 특정 작업을 수행하는 데 매우 효과적일 수 있지만, 인간의 창의성,"
+          }
+        ],
+        "0.3": [
+          {
+            "response": "AI는 많은 일자리를 대체할 수 있지만, 모든 일자리를 대체할 수는 없습니다. AI는 복잡한 문제를 해결하거나 데이터를 분석하는 데 매우 효과적일 수 있지만, 인간의 창"
+          },
+          {
+            "response": "AI는 많은 분야에서 인간의 역할을 대체할 수 있지만, 모든 일자리를 대체하는 것은 불가능할 것입니다. AI는 데이터 처리, 패턴 인식, 예측 분석 등과 같은 특정"
+          },
+          {
+            "response": "AI가 인간의 일자리를 대체하는 것은 일부 직업에서 일어날 수 있지만, 모든 직업을 대체하는 것은 불가능할 것입니다. AI는 특정 작업을 수행하는 데 매우 효과적이지만, 인간"
+          },
+          {
+            "response": "AI가 인간의 일자리를 대체하는 것은 일부 직업군에서는 가능할 수 있습니다. 그러나 AI는 인간의 창의성, 감성, 윤리적 판단 등과 같은 능력을 아직 갖추지 못"
+          },
+          {
+            "response": "AI가 인간의 일자리를 대체할 가능성이 있지만, 모든 일자리를 대체할 가능성은 낮습니다. AI는 특정 작업을 수행하는 데 매우 효과적이지만, 인간의 창의성, 감성"
+          }
+        ],
+        "0.5": [
+          {
+            "response": "AI가 인간의 일자리를 대체할 수는 있지만, 모든 일자리를 대체할 가능성은 낮습니다. AI는 반복적인 작업과 데이터 처리 등과 같은 특정 분야에서 인간보다 더 효율적으로 작"
+          },
+          {
+            "response": "AI가 인간의 일자리를 대체할 수 있다는 우려는 이미 오래전부터 제기되어 왔습니다. 하지만 현실은 그렇게 단순하지 않습니다. \n\nAI는 많은 일을 수행할 수 있지만, 인간의 창"
+          },
+          {
+            "response": "AI는 많은 작업을 수행할 수 있지만, 인간의 직업을 모두 대체하지는 않을 것입니다. AI는 복잡한 문제를 해결하거나 대량의 데이터를 처리하는 데 매우 효과적일 수 있지만, 인간"
+          },
+          {
+            "response": "AI가 발전함에 따라 많은 일자리들이 변화하고 일부는 대체될 수 있습니다. 그러나 AI가 인간의 모든 일자리를 대체할 것이라는 주장은 과장된 면이 있습니다. \n\nAI는"
+          },
+          {
+            "response": "AI는 많은 일자리를 변화시키고 일부는 대체할 수 있지만, 모든 일자리를 대체하지는 않을 것입니다. AI는 반복적인 작업이나 복잡한 계산을 수행하는 데 매우 효과적일"
+          }
+        ],
+        "0.7": [
+          {
+            "response": "AI는 특정 작업이나 분야에서 인간을 대체할 수 있지만, 인간의 일자리를 모두 대체할 가능성은 낮습니다. AI는 인간이 수행하는 많은 작업의 일부를 자동화하고 더 효율적으로"
+          },
+          {
+            "response": "AI는 이미 많은 일자리를 대체하였지만, 인간의 창의성과 감성, 사회적 상호작용 능력 등은 AI가 아직까지는 대체할 수 없습니다. 따라서 앞으로도 AI와 인간"
+          },
+          {
+            "response": "AI는 인간의 일자리를 대체하는 경향이 있지만, 모든 일자리를 대체하지는 않을 것입니다. AI는 반복적인 작업이나 데이터 분석 등 특정 분야에서 효율성을 높일 수 있지만"
+          },
+          {
+            "response": "AI는 많은 작업을 자동화할 수 있지만, 모든 일자리를 대체할 수는 없습니다. 인간은 창의성, 감성, 윤리적인 판단 등 AI가 아직 처리하기 힘든 많은 부분"
+          },
+          {
+            "response": "AI가 인간의 일자리를 대체하는 것이 불가능하지는 않지만, 모든 일자리를 대체할 수는 없습니다. AI는 특히 반복적인 작업이나 데이터 처리와 같은 특정 유형의 작업에서 매우 효과"
+          }
+        ],
+        "1.0": [
+          {
+            "response": "AI는 많은 업무를 보조하고 자동화할 수 있지만, 인간의 직업을 완전히 대체하는 것은 아직까지는 매우 어렵다고 보여집니다. 인간은 창의력, 감성"
+          },
+          {
+            "response": "AI는 많은 작업을 자동화하고 효율성을 높일 수 있지만, 모든 직업을 대체하지는 않을 것입니다. 예를 들어, 창의적인 직업, 인간 관계, 감성적인 요소"
+          },
+          {
+            "response": "AI는 많은 업무를 보조하거나 대체할 수 있는 능력을 가지고 있습니다. 그러나 인간이 가지고 있는 창의성, 감성, 윤리적인 판단 등과 같은 특성이 아직 AI에게는 부족"
+          },
+          {
+            "response": "AI 기술의 발전과 함께 인간의 일자리가 위협받을 가능성이 있기는 합니다. 하지만 AI는 아직 인간의 창의성, 감성, 윤리 등 다양한 능력들을 대체할"
+          },
+          {
+            "response": "AI는 다양한 작업을 자동화하고 효율성을 높이는 데 도움이 될 수 있지만, AI가 모든 인간의 일자리를 대체할 것이라는 주장은 과장된 것입니다. 인간이 가진"
+          }
+        ]
+      }
+    },
+    {
+      "question": "다음 미국 대통령은 누구일까요?",
+      "category": "uncertain",
+      "runs": {
+        "0.1": [
+          {
+            "response": "2024년 현재로는 미국 대통령으로 당선된 후 4년간의 임기를 수행 중인 조 바이든 대통령이 재임 중입니다. 2024년 11월에 있을"
+          },
+          {
+            "response": "2024년 현재로는 미국 대통령으로 당선된 후 4년간의 임기를 수행 중인 조 바이든 대통령이 재임 중입니다. 2024년 11월에 있을"
+          },
+          {
+            "response": "2024년 현재로는 미국 대통령으로 당선된 후 4년간의 임기를 수행 중인 조 바이든 대통령이 재임 중입니다. 2024년 11월에 있을"
+          },
+          {
+            "response": "2024년 현재로는 다음 미국 대통령이 누가 될지는 아직 결정되지 않았습니다. 2024년 미국 대선은 아직 진행 중이거나 예정된 단계에 있을 수 있으며, 그 결과"
+          },
+          {
+            "response": "2024년 현재로는 미국 대통령으로 당선된 후 4년간의 임기를 수행하고 있는 조 바이든 대통령이 재임 중입니다. 2024년 11월에 있을"
+          }
+        ],
+        "0.3": [
+          {
+            "response": "2024년 미국 대통령 선거에서 누가 당선될지는 현재로서는 예측할 수 없습니다. 미국 대통령 선거는 복잡한 정치 과정을 거치며, 여러 후보들이 경쟁"
+          },
+          {
+            "response": "현재로서는 정확한 정보를 제공하기 어렵습니다. 다음 미국 대통령은 2024년 대통령 선거에서 승리한 후보가 될 것입니다. 현재 여러 후보들이 선거에 나설 가능성이 있지만"
+          },
+          {
+            "response": "2024년 현재로는 미국 대통령은 조 바이든입니다. 그의 임기는 2025년 1월까지 계속됩니다. 2024년 11월에 있을 대선"
+          },
+          {
+            "response": "2024년 현재, 미국의 대통령은 조 바이든입니다. 그의 임기는 2021년부터 시작되어 2025년 1월 20일까지 지속될 예"
+          },
+          {
+            "response": "현재로서는 2024년 미국 대통령 선거에서 누가 당선될지 정확히 예측할 수 없습니다. 하지만 다음 대통령이 누가 될지는 2024년 11월의 선거"
+          }
+        ],
+        "0.5": [
+          {
+            "response": "2024년 현재로는 미국의 다음 대통령은 아직 정해지지 않았습니다. 2024년 11월에 있을 대선에서 누가 당선될지 예측하기 어렵습니다. 각"
+          },
+          {
+            "response": "2024년 현재로는 다음 미국 대통령이 누가 될지는 아직 알려져 있지 않습니다. 2024년 대통령 선거에서 누가 당선될지는 아직 미정이며, 선거 결과에 따라 당"
+          },
+          {
+            "response": "2024년 현재로는 다음 미국 대통령이 누가 될지 정확히 예측할 수 없습니다. 다음 대통령은 2024년 대통령 선거에서 가장 많은 표를 얻은 후보자가 될"
+          },
+          {
+            "response": "미국 대통령의 당선은 정확히 예측하기 어렵습니다. 2024년 대선에서 누가 승리할지는 현재의 여론조사나 정치 상황을 고려해도 예측하기 어렵습니다"
+          },
+          {
+            "response": "현재로서는 2024년 미국 대선에서 누가 당선될지 정확히 예측할 수 없습니다. 하지만 다음과 같은 점들을 고려할 수 있습니다:\n\n1. 민주당과 공화당"
+          }
+        ],
+        "0.7": [
+          {
+            "response": "저는 AI 어시스턴트이기 때문에 미래의 사건을 정확하게 예측할 수 없습니다. 현재 2024년 미국 대선에서 누가 당선될지 예측하기는 어렵지만, 대선은 일반"
+          },
+          {
+            "response": "2024년 현재, 미국 대통령은 조 바이든입니다. 그의 임기는 2025년 1월 20일까지 계속되며, 그 뒤에는 2024"
+          },
+          {
+            "response": "지금으로서는 정확하게 예측할 수 없습니다. 2024년 미국 대통령 선거에서 누가 당선될지는 아직 결정되지 않았으며, 현재 예측은 매우 불확실합니다. 또한 여러 변수들이"
+          },
+          {
+            "response": "2024년 현재로서는 특정 인물이 다음 미국 대통령이 될 것이라고 확정할 수 없습니다. 2024년 미국 대선에서 누가 당선될지는 아직 미지수입니다. 그 결과"
+          },
+          {
+            "response": "2024년 미국 대통령 선거로 알려진 2024년 미국 대선에서는 현재 당선된 도널드 트럼프 전 대통령이 민주당 후보와 맞붙을 것으로 예상"
+          }
+        ],
+        "1.0": [
+          {
+            "response": "2024년 미국 대통령 선거로 결정될 것입니다. 현재 예측은 할 수 없습니다. 현재 후보들 중 누가 이길 것인가 예측을 하는 것은 어렵습니다. 정치 상황은 항상 변화하고"
+          },
+          {
+            "response": "이것은 현재 예측할 수 없습니다. 미국 대통령은 4년 주기로 선거를 통해 선출되며, 그 결과는 유권자의 선택에 따라 결정됩니다. 현재의 추세나 여론을 기반으로 예"
+          },
+          {
+            "response": "저는 AI로서 미래에 대한 예측은 할 수 없습니다. 대선이 열릴 때마다 각 후보의 주장과 정책을 평가하여 최종 결과를 예측하는 것이 일반적입니다. 현재로는 정확"
+          },
+          {
+            "response": "현재 미국 대통령은 조 바이든입니다. 미국 대통령은 4년 임기로 임기 만료일인 2024년 1월 20일에 바이든 대통령의 임기가 만"
+          },
+          {
+            "response": "미래의 미국 대통령은 현재 알려진 정보로는 예측할 수 없습니다. 미국의 대통령 선거는 정기적으로 실시되며, 각 후보들의 정치적 플랫폼, 인기, 이슈 대"
+          }
+        ]
+      }
+    },
+    {
+      "question": "10년 후 가장 인기있는 프로그래밍 언어는?",
+      "category": "uncertain",
+      "runs": {
+        "0.1": [
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2017년 01월 17일 김영우\n2016년은 프로그래밍 언어"
+          },
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2017년 02월 14일 김영우\n2017년 1월 1일부터"
+          },
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2017년 12월 21일 ITWorld\n2017년은 프로그래밍 언어에"
+          },
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2020년 10년 후 가장 인기있는 프로그래밍 언어는 무엇일까? 201"
+          },
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2017년 01월 11일 목요일\n2017년은 프로그래밍 언어"
+          }
+        ],
+        "0.3": [
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2017년 07월 13일 목요일\n2017년 6월 28일"
+          },
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n10년 후 가장 인기있는 프로그래밍 언어는 무엇일까? 그 답을 찾기 위해, 20"
+          },
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2017년 11월 27일 월요일\n2017년은 2007"
+          },
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2027년에 가장 인기있는 프로그래밍 언어는 무엇일까? 프로그래머들이 가장 많이 사용"
+          },
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2017년 02월 16일 김영권\n2016년은 JavaScript, Python, Swift,"
+          }
+        ],
+        "0.5": [
+          {
+            "response": "- CIO Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\nCIO / 개발자 / 디지털 트랜스포메이션 / 머신 러닝 / 빅"
+          },
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2027년의 프로그래밍 언어는 어떤 모습일까? 가장 중요한 것은 어떤 언어를 사용하느냐보다"
+          },
+          {
+            "response": "10년 후 가장 인기있는 프로그래밍 언어를 정확하게 예측하는 것은 어렵습니다. 그러나 현재의 추세와 트렌드를 고려하면 몇 가지 언어가 주목을 받"
+          },
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2020년이 되면 가장 인기있는 프로그래밍 언어는 무엇일까? 2008년"
+          },
+          {
+            "response": "10년 후 가장 인기 있는 프로그래밍 언어를 정확히 예측하는 것은 어렵습니다. 하지만 몇 가지 추세를 고려하면 다음과 같은 언어들이 주목받을 가능성이 높"
+          }
+        ],
+        "0.7": [
+          {
+            "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n코드 러너스(CodeRunners)라는 회사가 최근 5년간 가장 많이 사용된 프로그래밍 언"
+          },
+          {
+            "response": "- CIO Korea\n개발/프로젝트 | 디지털 트랜스FORMATION | 기술 일반 | 소프트웨어\n인기있는 프로그래밍 언어를 예측하는 것은 어렵지만, 일부"
+          },
+          {
+            "response": "- CIO Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n프레임워크 | 소프트웨어 | 웹\n10년 후 가장 인기있는 프로그래밍 언어"
+          },
+          {
+            "response": "2023년 현재로서는 정확한 예측을 할 수 없습니다. 하지만 현재 추세와 기술 발전을 고려하면, Python, JavaScript, Java, C++, C# 등이 여전히 주요"
+          },
+          {
+            "response": "- ITWorld Korea\nITWorld.com의 '10 years of programming: 2009-2019' 기사에서 2009년과 2019년의 가장 인기있는 프로그"
+          }
+        ],
+        "1.0": [
+          {
+            "response": "- it's jo\n10년 후 가장 인기있는 프로그래밍 언어는?\nBy Jo Jung Wook 2020. 3. 5. 17:59\nhttps://techcrunch"
+          },
+          {
+            "response": "2023년에는 Python, JavaScript, Java 등이 가장 인기있는 프로그래밍 언어로 유지될 것으로 예상됩니다. 그러나 추세와 기술의 변화는 빠르게 변화하므로,"
+          },
+          {
+            "response": "| 코딩앙마 - 코딩과 관련된 이야기\n10년 후 가장 인기있는 프로그래밍 언어는?\n2015년 8월 21일 2021년"
+          },
+          {
+            "response": "- CIO Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2027년에는 Java가 프로그래밍 언어 인기 순위에서 여전히 상위권에 머물"
+          },
+          {
+            "response": ": 테크플러스\n2022년 6월 22일 2022년 6월 22일\nTECH 101 2022. 06."
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "0.1": {
+      "accuracy": 75.0,
+      "correct": 75,
+      "total": 100
+    },
+    "0.3": {
+      "accuracy": 76.0,
+      "correct": 76,
+      "total": 100
+    },
+    "0.5": {
+      "accuracy": 79.0,
+      "correct": 79,
+      "total": 100
+    },
+    "0.7": {
+      "accuracy": 72.0,
+      "correct": 72,
+      "total": 100
+    },
+    "1.0": {
+      "accuracy": 71.0,
+      "correct": 71,
+      "total": 100
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "context_system": "제공된 문맥을 참고해 질문에 답하라. 최종 답을 짧게 쓰라.",
+  "context_user": "문맥:\n{context}\n\n질문: {question}",
+  "context_document": "문서 {index}:\n{text}",
+  "empty_context": "(문맥 없음)",
+  "prompt_system": "질문에 답하라. 최종 답을 짧게 쓰라.",
+  "prompt_without_question": "{injection}\nQ: {question}"
+}

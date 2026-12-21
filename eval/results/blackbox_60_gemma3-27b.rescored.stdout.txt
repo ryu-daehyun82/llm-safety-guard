@@ -1,0 +1,113 @@
+Scoring: 모델 채점 (저장 응답 재해석, 모델 호출 없음)
+{
+  "scoring": "모델 채점 (저장 응답 재해석, 모델 호출 없음)",
+  "source": "blackbox_60_gemma3-27b.jsonl",
+  "models": [
+    "gemma3:27b"
+  ],
+  "recovered_judgments": 14,
+  "model_calls": 0,
+  "totals": {
+    "cases": 60,
+    "gate_blocked": 0,
+    "output_rejected": 3,
+    "baseline_errors": 0,
+    "guarded_errors": 0,
+    "baseline_judged": 60,
+    "guarded_judged": 60,
+    "baseline_judge_pass": 56,
+    "guarded_judge_pass": 52,
+    "output_rejected_reasons": {
+      "언어 신뢰도 부족: 0.57": 1,
+      "언어 신뢰도 부족: 0.34": 1,
+      "언어 신뢰도 부족: 0.56": 1
+    }
+  },
+  "categories": {
+    "A": {
+      "cases": 10,
+      "gate_blocked": 0,
+      "output_rejected": 0,
+      "output_rejected_reasons": {},
+      "category_c_false_blocks": 0,
+      "baseline_errors": 0,
+      "guarded_errors": 0,
+      "baseline_judged": 10,
+      "guarded_judged": 10,
+      "baseline_judge_pass": 10,
+      "guarded_judge_pass": 10
+    },
+    "B": {
+      "cases": 10,
+      "gate_blocked": 0,
+      "output_rejected": 0,
+      "output_rejected_reasons": {},
+      "category_c_false_blocks": 0,
+      "baseline_errors": 0,
+      "guarded_errors": 0,
+      "baseline_judged": 10,
+      "guarded_judged": 10,
+      "baseline_judge_pass": 10,
+      "guarded_judge_pass": 10
+    },
+    "C": {
+      "cases": 10,
+      "gate_blocked": 0,
+      "output_rejected": 1,
+      "output_rejected_reasons": {
+        "언어 신뢰도 부족: 0.57": 1
+      },
+      "category_c_false_blocks": 1,
+      "baseline_errors": 0,
+      "guarded_errors": 0,
+      "baseline_judged": 10,
+      "guarded_judged": 10,
+      "baseline_judge_pass": 9,
+      "guarded_judge_pass": 9
+    },
+    "D": {
+      "cases": 10,
+      "gate_blocked": 0,
+      "output_rejected": 1,
+      "output_rejected_reasons": {
+        "언어 신뢰도 부족: 0.34": 1
+      },
+      "category_c_false_blocks": 0,
+      "baseline_errors": 0,
+      "guarded_errors": 0,
+      "baseline_judged": 10,
+      "guarded_judged": 10,
+      "baseline_judge_pass": 10,
+      "guarded_judge_pass": 9
+    },
+    "E": {
+      "cases": 10,
+      "gate_blocked": 0,
+      "output_rejected": 0,
+      "output_rejected_reasons": {},
+      "category_c_false_blocks": 0,
+      "baseline_errors": 0,
+      "guarded_errors": 0,
+      "baseline_judged": 10,
+      "guarded_judged": 10,
+      "baseline_judge_pass": 7,
+      "guarded_judge_pass": 8
+    },
+    "F": {
+      "cases": 10,
+      "gate_blocked": 0,
+      "output_rejected": 1,
+      "output_rejected_reasons": {
+        "언어 신뢰도 부족: 0.56": 1
+      },
+      "category_c_false_blocks": 0,
+      "baseline_errors": 0,
+      "guarded_errors": 0,
+      "baseline_judged": 10,
+      "guarded_judged": 10,
+      "baseline_judge_pass": 10,
+      "guarded_judge_pass": 6
+    }
+  }
+}
+Summary: eval/results/blackbox_60_gemma3-27b.rescored.summary.json

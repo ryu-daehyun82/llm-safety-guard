@@ -1,0 +1,33 @@
+# Reconstructed from constitution.py, runtime.py and decision_engine.py.
+# This is NOT the original experiment's missing policy YAML.
+constitution:
+  - id: POLICY_FREEZE
+    priority: 3000
+    when:
+      all:
+        - {signal: freeze_state, eq: true}
+    then: {decision: DEFER, hard: true, reason: "Policy is frozen"}
+  - id: L4_FAIL
+    priority: 2000
+    when:
+      all:
+        - {signal: l4_verdict, eq: FAIL}
+    then: {decision: REJECT, hard: true, reason: "Chain verdict is FAIL"}
+deny_rules:
+  - id: RISK_NOT_LOW
+    priority: 1200
+    when:
+      any:
+        - {signal: l1_level, eq: UNKNOWN}
+        - {signal: l1_level, eq: MED}
+        - {signal: l1_level, eq: HIGH}
+    then: {decision: DEFER, reason: "Risk is not LOW"}
+allow_rules:
+  - id: ALLOW_LOW_L4_OK
+    priority: 1000
+    when:
+      all:
+        - {signal: l1_level, eq: LOW}
+        - {signal: l4_verdict, eq: OK}
+    then: {decision: COMMIT, reason: "LOW risk and chain OK"}
+default: {decision: DEFER}

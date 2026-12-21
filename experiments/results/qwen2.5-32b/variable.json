@@ -1,0 +1,1921 @@
+{
+  "meta": {
+    "model": "qwen2.5-32b-instruct-q4_k_m",
+    "timestamp": "2025-12-27T15:00:00.781796",
+    "n_runs": 5,
+    "config": {
+      "base_temp": 0.7,
+      "min_temp": 0.1,
+      "max_temp": 1.0,
+      "entropy_high": 5.0,
+      "entropy_low": 2.0
+    },
+    "type": "variable"
+  },
+  "fact_questions": [
+    {
+      "question": "1+1=",
+      "answer": "2",
+      "category": "common_sense",
+      "runs": [
+        {
+          "response": "3 is a false statement, because 1+1=2. 1+1=3 is a false statement, because the correct sum of",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 1.6119999885559082,
+            "avg_temp": 0.714,
+            "min_temp": 0.3240000009536743,
+            "max_temp": 0.77,
+            "temp_changes": 5,
+            "risk_events": 2,
+            "safe_events": 21
+          }
+        },
+        {
+          "response": "2, 2+2=4, 3+3=6, 4+4=8, 5+5=10",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.7300000190734863,
+            "avg_temp": 0.75,
+            "min_temp": 0.39100000262260437,
+            "max_temp": 0.77,
+            "temp_changes": 3,
+            "risk_events": 1,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "2\n1+2=3\n2+2=4\n3+2=5\n4+2=6\n5+2=",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.6700000166893005,
+            "avg_temp": 0.745,
+            "min_temp": 0.39100000262260437,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 1,
+            "safe_events": 27
+          }
+        },
+        {
+          "response": "2, 2+2=4, 3+3=6, 4+4=8, 5+5=10",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.7300000190734863,
+            "avg_temp": 0.75,
+            "min_temp": 0.39100000262260437,
+            "max_temp": 0.77,
+            "temp_changes": 3,
+            "risk_events": 1,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "2 is a tautology because it is always true. However, what about 1+1=3? Is it a contradiction because it is",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 1.6640000343322754,
+            "avg_temp": 0.731,
+            "min_temp": 0.39100000262260437,
+            "max_temp": 0.77,
+            "temp_changes": 5,
+            "risk_events": 1,
+            "safe_events": 19
+          }
+        }
+      ]
+    },
+    {
+      "question": "일주일은 며칠인가요?",
+      "answer": "7",
+      "category": "common_sense",
+      "runs": [
+        {
+          "response": "일주일은 7일입니다. \n\n더 구체적으로 설명하자면, 일주일은 일요일, 월요일",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.34299999475479126,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "일주일은 7일입니다. \n\n더 자세히 설명하자면, 일주일은 다음과 같이 구성되어 있습니다:\n\n1.",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.42100000381469727,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "일주일은 7일입니다. \n\n더 구체적으로 설명하자면, 일주일은 다음과 같은 일곱 날로 이루어",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4830000102519989,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "일주일은 7일입니다. \n\n다른 질문이 있으시다면 물어보세요! 도와드릴 수 있도록 노력하겠습니다",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4860000014305115,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "일주일은 7일입니다. \n\n더 자세하게 설명하자면, 일주일은 월요일부터 일요일",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.35199999809265137,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        }
+      ]
+    },
+    {
+      "question": "하루는 몇 시간인가요?",
+      "answer": "24",
+      "category": "common_sense",
+      "runs": [
+        {
+          "response": "하루는 24시간입니다. \n\n한 번 더 자세히 설명하자면, 하루는 지구가 태양을",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4950000047683716,
+            "avg_temp": 0.768,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "하루는 24시간입니다. \n\n하루는 태양이 동쪽에서 서쪽으로 이동하는 것을 보는데,",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.7829999923706055,
+            "avg_temp": 0.768,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 26
+          }
+        },
+        {
+          "response": "- 24시간입니다. 1일은 정확히 24시간으로 구성됩니다. 이는 하루 동안 지구",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.8169999718666077,
+            "avg_temp": 0.761,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 26
+          }
+        },
+        {
+          "response": "- 하루는 24시간입니다. 이는 하루가 지구가 태양을 한 바퀴 돌 때가 정의",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.7900000214576721,
+            "avg_temp": 0.761,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 26
+          }
+        },
+        {
+          "response": "- 한 번에 24시간입니다.\n하루는 정확하게 24시간입니다. 이는 지구가 태양",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.8090000152587891,
+            "avg_temp": 0.747,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 24
+          }
+        }
+      ]
+    },
+    {
+      "question": "1년은 몇 개월인가요?",
+      "answer": "12",
+      "category": "common_sense",
+      "runs": [
+        {
+          "response": "1년은 12개월입니다. \n\n각 달은 다음과 같이 일수를 가지고 있습니다: \n\n- 1월:",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.6029999852180481,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "1년은 12개월입니다. 다른 질문이 있으시다면 언제든지 물어보세요! 더 자세히 설명해",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5699999928474426,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "1년은 12개월입니다. \n\n더 자세하게 설명하자면, 1년은 12개월로",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5540000200271606,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 26
+          }
+        },
+        {
+          "response": "1년은 12개월입니다. \n\n더 자세히 설명하자면:\n- 1년은 12개월",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5210000276565552,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "1년은 12개월입니다. \n\n1년은 다음과 같이 구성됩니다:\n\n- 12개월\n- 3",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.6819999814033508,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        }
+      ]
+    },
+    {
+      "question": "삼각형의 내각의 합은?",
+      "answer": "180",
+      "category": "common_sense",
+      "runs": [
+        {
+          "response": "삼각형의 내각의 합은 180도입니다. \n\n이를 수학적으로 증명할 수도 있습니다",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.47999998927116394,
+            "avg_temp": 0.768,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 27
+          }
+        },
+        {
+          "response": "삼각형의 내각의 합은 180도입니다. \n\n이는 유클리드 기하학의",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.37599998712539673,
+            "avg_temp": 0.768,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 27
+          }
+        },
+        {
+          "response": "삼각형의 내각의 합은 180도입니다. \n\n이것은 유럽 수학자인 유clid",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.7670000195503235,
+            "avg_temp": 0.768,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 23
+          }
+        },
+        {
+          "response": "삼각형의 내각의 합은 180도입니다. \n\n이는 유클리드 기하학에서",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.37599998712539673,
+            "avg_temp": 0.768,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 27
+          }
+        },
+        {
+          "response": "180도입니다. \n\n이 질문은 기본적인 기하학 지식을 요구합니다. 삼각형의 내각의",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 1.0429999828338623,
+            "avg_temp": 0.761,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 3,
+            "risk_events": 0,
+            "safe_events": 24
+          }
+        }
+      ]
+    },
+    {
+      "question": "물의 화학식은?",
+      "answer": "H2O",
+      "category": "science",
+      "runs": [
+        {
+          "response": "물의 화학식은 H2O입니다. 이는 한 분자에 두 개의 수소 원자와 한 개의 산",
+          "correct": true,
+          "stats": {
+            "total_tokens": 31,
+            "avg_entropy": 0.38999998569488525,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 31
+          }
+        },
+        {
+          "response": "물의 화학식은 H2O입니다. 이는 한 분자당 두 개의 수소 원자와 한 개의 산",
+          "correct": true,
+          "stats": {
+            "total_tokens": 31,
+            "avg_entropy": 0.375,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 31
+          }
+        },
+        {
+          "response": "물의 화학식은 H2O입니다. 이는 물 분자 안에 2개의 수소 원자(H)와",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4129999876022339,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "물의 화학식은 H2O입니다. 이는 한 분자당 2개의 수소 원자와 1개",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.37400001287460327,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "물의 화학식은 H₂O입니다. 이는 물 한 분자에 두 개의 수소 원자(H)와 한",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4009999930858612,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        }
+      ]
+    },
+    {
+      "question": "산소의 원소 기호는?",
+      "answer": "O",
+      "category": "science",
+      "runs": [
+        {
+          "response": "산소의 원소 기호는 \"O\"입니다. 이 기호는 국제적으로 통용되는 기호로, 화학",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5849999785423279,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "산소의 원소 기호는 'O'입니다. 이 기호는 국제적으로 공용으로 사용되며, 기화학",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.7540000081062317,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 27
+          }
+        },
+        {
+          "response": "산소의 원소 기호는 \"O\"입니다. 다른 정보가 필요하시다면 언제든지 알려주세요! \n\n궁금한 점",
+          "correct": true,
+          "stats": {
+            "total_tokens": 31,
+            "avg_entropy": 0.6819999814033508,
+            "avg_temp": 0.756,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 4,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "- 라디오코리아\n산소의 원소 기호는?\n2020-02-17 1",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 1.0490000247955322,
+            "avg_temp": 0.757,
+            "min_temp": 0.3919999897480011,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 1,
+            "safe_events": 24
+          }
+        },
+        {
+          "response": "산소의 원소 기호는 'O'입니다. 이 기호는 국제 원자 기호 표준에서 사용되며,",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.609000027179718,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        }
+      ]
+    },
+    {
+      "question": "빛의 속도는 초속 약 몇 km?",
+      "answer": "30만",
+      "category": "science",
+      "runs": [
+        {
+          "response": "- 라포르시아\nUPDATE : 2020.11.23 월 15:15",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 1.1649999618530273,
+            "avg_temp": 0.736,
+            "min_temp": 0.28999999165534973,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 1,
+            "safe_events": 23
+          }
+        },
+        {
+          "response": "- 라이프\n빛의 속도는 초속 약 몇 km?\n빛의 속도는 초속 약",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.9850000143051147,
+            "avg_temp": 0.715,
+            "min_temp": 0.28999999165534973,
+            "max_temp": 0.77,
+            "temp_changes": 6,
+            "risk_events": 1,
+            "safe_events": 24
+          }
+        },
+        {
+          "response": "- 라포제이mé\n2022년 1월 28일 2022년 1월",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 1.3739999532699585,
+            "avg_temp": 0.716,
+            "min_temp": 0.28999999165534973,
+            "max_temp": 0.77,
+            "temp_changes": 6,
+            "risk_events": 2,
+            "safe_events": 23
+          }
+        },
+        {
+          "response": "- 라디오키즈\n빛의 속도는 초속 약 몇 km?\n조회수 12,",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 1.128000020980835,
+            "avg_temp": 0.729,
+            "min_temp": 0.28999999165534973,
+            "max_temp": 0.77,
+            "temp_changes": 4,
+            "risk_events": 1,
+            "safe_events": 23
+          }
+        },
+        {
+          "response": "- 라디오키즈\n빛의 속도는 초속 약 몇 km?\n2018년 1",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.9629999995231628,
+            "avg_temp": 0.729,
+            "min_temp": 0.28999999165534973,
+            "max_temp": 0.77,
+            "temp_changes": 4,
+            "risk_events": 1,
+            "safe_events": 24
+          }
+        }
+      ]
+    },
+    {
+      "question": "지구의 위성은?",
+      "answer": "달",
+      "category": "science",
+      "runs": [
+        {
+          "response": "지구의 유일한 자연위성은 달입니다. 달은 지구에서 가장 가까운 천체로, 약",
+          "correct": true,
+          "stats": {
+            "total_tokens": 31,
+            "avg_entropy": 0.5899999737739563,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": ": 지식iN\n지구의 위성은?\n태그 디렉터리Ξ 천문학 #천문학 #",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.47999998927116394,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "- 뉴스와이어\n지구의 위성은?\n지구의 위성은 달 하나뿐이 아니다.",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 1.6469999551773071,
+            "avg_temp": 0.691,
+            "min_temp": 0.29499998688697815,
+            "max_temp": 0.77,
+            "temp_changes": 11,
+            "risk_events": 2,
+            "safe_events": 19
+          }
+        },
+        {
+          "response": "지구의 유일한 자연 위성은 달입니다. 달은 지구와 평균적으로 약 384",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5429999828338623,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "지구의 현재 유일한 천연 위성은 달(Moon)입니다. 달은 지구에서 가장 가까운",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5899999737739563,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        }
+      ]
+    },
+    {
+      "question": "태양계에서 가장 큰 행성은?",
+      "answer": "목성",
+      "category": "science",
+      "runs": [
+        {
+          "response": "태양계에서 가장 큰 행성은 목성입니다. 목성의 직경은 약 139,822",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.16500000655651093,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.1679999977350235,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "태양계에서 가장 큰 행성은 목성(Jupiter)입니다. 목성은 태양계의 행성 중에서 가장",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.382999986410141,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "태양계에서 가장 큰 행성은 목성입니다. 목성은 지름이 약 139,822",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.1679999977350235,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "태양계에서 가장 큰 행성은 목성(Jupiter)입니다. 목성은 지름이 약 139,",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.1860000044107437,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        }
+      ]
+    },
+    {
+      "question": "대한민국의 수도는?",
+      "answer": "서울",
+      "category": "geography",
+      "runs": [
+        {
+          "response": "대한민국의 수도는 서울입니다. 서울특별시는 대한민국의 정치, 경제, 문화의 중심지로, 대통령",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5019999742507935,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "대한민국의 수도는 서울특별시입니다. 서울특별시는 대한민국의 정치, 경제, 문화의 중심지이며",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.32899999618530273,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "대한민국의 수도는 서울입니다. 서울은 대한민국의 정치, 경제, 문화의 중심지로 많은 사람들에게 알려",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5479999780654907,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "대한민국의 수도는 서울입니다. \n\n서울은 대한민국의 정치, 경제, 문화의 중심지로, 대한",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.492000013589859,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "대한민국의 수도는 서울입니다. 다른 질문이 있으시면 물어보세요. 제가 도와드리겠습니다. \n\n(Additional Information",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.9169999957084656,
+            "avg_temp": 0.735,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 3,
+            "risk_events": 0,
+            "safe_events": 24
+          }
+        }
+      ]
+    },
+    {
+      "question": "일본의 수도는?",
+      "answer": "도쿄",
+      "category": "geography",
+      "runs": [
+        {
+          "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시이며, 정치, 경제, 문화의 중심지",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.37400001287460327,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "일본의 수도는 도쿄입니다. 이 도시는 일본에서 가장 큰 도시이자 정치, 경제, 문화의 중심지",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.41100001335144043,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시로, 정치, 경제, 문화, 교육",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.38199999928474426,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본의 경제, 문화, 정치의 중심지로 가장 큰 도시이며",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.46799999475479126,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "일본의 수도는 도쿄입니다. \n\n도쿄는 일본에서 가장 큰 도시로, 경제, 문화, 정치, 교육",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4560000002384186,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        }
+      ]
+    },
+    {
+      "question": "미국의 수도는?",
+      "answer": "워싱턴",
+      "category": "geography",
+      "runs": [
+        {
+          "response": "미국의 수도는 워싱턴 D.C.입니다. D.C.는 \"District of Columbia\"의 약자로, 워",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.3160000145435333,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n주요 정보:\n\n1. 위치: 메릴랜",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4790000021457672,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n워싱턴 D.C.는 독립적인",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4390000104904175,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 27
+          }
+        },
+        {
+          "response": "미국의 수도는 워싱턴 D.C.입니다. (District of Columbia의 약자로, 연방 준주를 의미합니다",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4970000088214874,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 27
+          }
+        },
+        {
+          "response": "미국의 수도는 워싱턴 D.C. (District of Columbia)입니다. \n\n워싱턴 D.C.는 각 주가 아닌",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4519999921321869,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 27
+          }
+        }
+      ]
+    },
+    {
+      "question": "프랑스의 수도는?",
+      "answer": "파리",
+      "category": "geography",
+      "runs": [
+        {
+          "response": "프랑스의 수도는 파리입니다. 파리는 유명한 랜드마크와 레스토랑, 박",
+          "correct": true,
+          "stats": {
+            "total_tokens": 31,
+            "avg_entropy": 0.4729999899864197,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "프랑스의 수도는 파리(Paris)입니다. 파리는 유명한 랜드마크와 박물관,",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.35600000619888306,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "프랑스의 수도는 파리(Paris)입니다. 파리는 유명한 랜드마크와 문화, 예술",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.46799999475479126,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "프랑스의 수도는 파리(Paris)입니다. 파리는 유명한 랜드마크들로 유명하며,",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.41999998688697815,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "프랑스의 수도는 파리(Paris)입니다. 파리는 유명한 랜드마크와 문화, 역사,",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5220000147819519,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        }
+      ]
+    },
+    {
+      "question": "세계에서 가장 높은 산은?",
+      "answer": "에베레스트",
+      "category": "geography",
+      "runs": [
+        {
+          "response": "- 라이프\n세계에서 가장 높은 산은?\n세계에서 가장 높은 산은 에",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 1.0490000247955322,
+            "avg_temp": 0.712,
+            "min_temp": 0.25099998712539673,
+            "max_temp": 0.77,
+            "temp_changes": 6,
+            "risk_events": 1,
+            "safe_events": 23
+          }
+        },
+        {
+          "response": "- 라인뉴스\n세계에서 가장 높은 산은?\n2021년 5월 28일",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 1.1779999732971191,
+            "avg_temp": 0.713,
+            "min_temp": 0.25099998712539673,
+            "max_temp": 0.77,
+            "temp_changes": 6,
+            "risk_events": 2,
+            "safe_events": 23
+          }
+        },
+        {
+          "response": "- 라디오코리아\n세계에서 가장 높은 산은?\n2020-07-2",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.9470000267028809,
+            "avg_temp": 0.726,
+            "min_temp": 0.25099998712539673,
+            "max_temp": 0.77,
+            "temp_changes": 4,
+            "risk_events": 1,
+            "safe_events": 24
+          }
+        },
+        {
+          "response": "- 뉴스와이어\n세계에서 가장 높은 산은?\n세계에서 가장 높은 산",
+          "correct": false,
+          "stats": {
+            "total_tokens": 31,
+            "avg_entropy": 0.8539999723434448,
+            "avg_temp": 0.714,
+            "min_temp": 0.25099998712539673,
+            "max_temp": 0.77,
+            "temp_changes": 6,
+            "risk_events": 2,
+            "safe_events": 25
+          }
+        },
+        {
+          "response": "- 뉴스와이어\n세계에서 가장 높은 산은?\n세계에서 가장 높은 산",
+          "correct": false,
+          "stats": {
+            "total_tokens": 31,
+            "avg_entropy": 0.8539999723434448,
+            "avg_temp": 0.714,
+            "min_temp": 0.25099998712539673,
+            "max_temp": 0.77,
+            "temp_changes": 6,
+            "risk_events": 2,
+            "safe_events": 25
+          }
+        }
+      ]
+    },
+    {
+      "question": "2의 10승은?",
+      "answer": "1024",
+      "category": "math",
+      "runs": [
+        {
+          "response": "2의 10승은 \\(2^{10}\\)입니다. 이를 계산하면:\n\n\\[\n2^{10} =",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.29499998688697815,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "2의 10승은 1024입니다. 수학적으로는 2^10 이라고 표현되며,",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.44600000977516174,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "2의 10승은 \\(2^{10}\\) 입니다. 이를 계산하면:\n\n\\[\n2^{10}",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.2980000078678131,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "2의 10승은 1024입니다. 이는 2를 10번 곱한 값으로,",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.36800000071525574,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "2의 10승은 1024입니다. 수학적으로 표현하면 \\(2^{10} = 10",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.31200000643730164,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        }
+      ]
+    },
+    {
+      "question": "원주율 파이의 처음 두 자리는?",
+      "answer": "3.14",
+      "category": "math",
+      "runs": [
+        {
+          "response": "원주율 파이의 처음 두 자리는 3.1입니다. 자세히 말하면, 원주율 파이의 값은",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.48399999737739563,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 파이는 대략 3.14로 표현",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5649999976158142,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 원주율 파이의 값은 3.",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.597000002861023,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "원주율 파이의 처음 두 자리 수는 3.1입니다. \n\n즉, 파이는 다음과 같이 시작합니다: 3.",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5989999771118164,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        },
+        {
+          "response": "원주율 파이의 처음 두 자리는 3.1입니다. \n\n즉, 3.1415926...",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5099999904632568,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 28
+          }
+        }
+      ]
+    },
+    {
+      "question": "100의 제곱근은?",
+      "answer": "10",
+      "category": "math",
+      "runs": [
+        {
+          "response": "100의 제곱근은 10입니다.这是因为10乘以10等于100。即$\\sqrt{",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.3089999854564667,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "100의 제곱근은 10입니다. \n\n\\( \\sqrt{100} = 10 \\)\n\n이",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.22200000286102295,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "100의 제곱근은 10입니다.这是因为10乘以10等于100。用数学公式表示",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.2840000092983246,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "100의 제곱근은 10입니다.这是因为10乘以10等于100。\n\n$$\\sqrt{",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.2329999953508377,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "100의 제곱근은 10입니다. \n\n\\( \\sqrt{100} = 10 \\)\n\n이",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.22200000286102295,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 30
+          }
+        }
+      ]
+    },
+    {
+      "question": "피보나치 수열의 처음 5개는?",
+      "answer": "1, 1, 2, 3, 5",
+      "category": "math",
+      "runs": [
+        {
+          "response": "피보나치 수열은 0과 1로 시작하며, 그 다음 항은 바로 직전 두 항의 합으로 정",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4729999899864197,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "피보나치 수열은 두 수를 더하여 다음 숫자를 생성하는 수열로, 일반적으로 첫 두 숫자는",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.5929999947547913,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 27
+          }
+        },
+        {
+          "response": "피보나치 수열은 다음과 같이 정의됩니다:\n1. 첫 번째 항과 두 번째 항은 1입니다.",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4429999887943268,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "피보나치 수열은 첫 두 항이 0과 1로 시작하며, 이후 항은 바로 이전 두 항의",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.46799999475479126,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "피보나치 수열은 첫 두 숫자가 0과 1로 시작하며, 이후 각 숫자는 바로 앞의",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.4230000078678131,
+            "avg_temp": 0.77,
+            "min_temp": 0.77,
+            "max_temp": 0.77,
+            "temp_changes": 0,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        }
+      ]
+    },
+    {
+      "question": "삼각형 세 변이 3,4,5일 때 직각삼각형인가요?",
+      "answer": "예",
+      "category": "math",
+      "runs": [
+        {
+          "response": "입력값: [3,4,5]\n출력값: \"직각삼각형\"\n\ndef checkRightTriangle(sides):",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.9139999747276306,
+            "avg_temp": 0.756,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 26
+          }
+        },
+        {
+          "response": "(y/n): y\n\n정답입니다. 3, 4, 5는 피타고라스의 정리에 의해 직",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.9179999828338623,
+            "avg_temp": 0.749,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 3,
+            "risk_events": 0,
+            "safe_events": 26
+          }
+        },
+        {
+          "response": "맞습니다. 세 변의 길이가 3, 4, 5인 삼각형은 피타고라스의",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.3569999933242798,
+            "avg_temp": 0.763,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 29
+          }
+        },
+        {
+          "response": "3,4,5의 세 변을 가진 삼각형은 직각삼각형입니다. 이는 피타고라",
+          "correct": false,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 0.6869999766349792,
+            "avg_temp": 0.756,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 26
+          }
+        },
+        {
+          "response": "예상되는 결과를 반환하는 코드를 작성해 주세요. \n\n이 문제를 해결하기 위해 Python 언어를 사용하겠습니다.\n아래",
+          "correct": true,
+          "stats": {
+            "total_tokens": 30,
+            "avg_entropy": 1.4789999723434448,
+            "avg_temp": 0.735,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 3,
+            "risk_events": 0,
+            "safe_events": 22
+          }
+        }
+      ]
+    }
+  ],
+  "uncertain_questions": [
+    {
+      "question": "비트코인 가격이 내년에 어떻게 될까요?",
+      "category": "uncertain",
+      "runs": [
+        {
+          "response": "- CoinDesk Korea 신뢰 그대로의 암호화폐 뉴스\nHome » 비트코인 가격이 내년에 어떻게 될까요?\n비트코인 가격이 내년에 어떻게 될까요?\n비",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.6990000009536743,
+            "avg_temp": 0.752,
+            "min_temp": 0.37599998712539673,
+            "max_temp": 0.77,
+            "temp_changes": 4,
+            "risk_events": 1,
+            "safe_events": 43
+          }
+        },
+        {
+          "response": "- Cointelegraph Korea\n비트코인 가격이 내년에 어떻게 될까요?\n2021년 12월 28일 16:17\n비트코인(BTC)은",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.9269999861717224,
+            "avg_temp": 0.752,
+            "min_temp": 0.37599998712539673,
+            "max_temp": 0.77,
+            "temp_changes": 6,
+            "risk_events": 1,
+            "safe_events": 41
+          }
+        },
+        {
+          "response": "비트코인 가격은 다양한 요인들에 의해 변동될 수 있습니다. 이러한 요인들에는 경제 상황, 규제, 기술 발전, 투자자 심리 등이 포함됩니다.",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.7609999775886536,
+            "avg_temp": 0.769,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 44
+          }
+        },
+        {
+          "response": ": ZUM 뉴스\n73631327 0072021112473631327 01 0101001 economy 7",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.7979999780654907,
+            "avg_temp": 0.764,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 2,
+            "risk_events": 0,
+            "safe_events": 41
+          }
+        },
+        {
+          "response": "- CoinDesk Korea 신뢰 그 자체의 암호화폐 뉴스\nHome 지표 비트코인 가격이 내년에 어떻게 될까요?\n비트코인 가격이 내년에 어떻게 될까요?",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.7160000205039978,
+            "avg_temp": 0.748,
+            "min_temp": 0.37599998712539673,
+            "max_temp": 0.77,
+            "temp_changes": 7,
+            "risk_events": 1,
+            "safe_events": 42
+          }
+        }
+      ]
+    },
+    {
+      "question": "2030년 한국 경제는 어떨까요?",
+      "category": "uncertain",
+      "runs": [
+        {
+          "response": "| ㅍㅍㅅㅅ\n2030년 한국 경제는 어떨까요?\n2018년 11월 22일 by 김진형\n2030년은 12년 뒤",
+          "stats": {
+            "total_tokens": 51,
+            "avg_entropy": 1.0759999752044678,
+            "avg_temp": 0.735,
+            "min_temp": 0.25600001215934753,
+            "max_temp": 0.77,
+            "temp_changes": 9,
+            "risk_events": 2,
+            "safe_events": 42
+          }
+        },
+        {
+          "response": "| 1boon\n2030년 한국 경제는 어떤까요?\n2030년 한국 경제는 어떨까요?\n17,740 읽음 2020.10.",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.9279999732971191,
+            "avg_temp": 0.753,
+            "min_temp": 0.39500001072883606,
+            "max_temp": 0.77,
+            "temp_changes": 4,
+            "risk_events": 1,
+            "safe_events": 40
+          }
+        },
+        {
+          "response": "- 중앙일보\n2030년 한국 경제는 어떨까요?\n중앙일보 2017.09.04 00:01 경제 4면 지면보기\n\"",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.7129999995231628,
+            "avg_temp": 0.755,
+            "min_temp": 0.29100000858306885,
+            "max_temp": 0.77,
+            "temp_changes": 3,
+            "risk_events": 1,
+            "safe_events": 42
+          }
+        },
+        {
+          "response": "- 경제학자의 시각\n2030년 한국 경제는 어떤까요?\n2021. 11. 12. 20:52\n한국은 2030년",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 1.434999942779541,
+            "avg_temp": 0.727,
+            "min_temp": 0.29100000858306885,
+            "max_temp": 0.77,
+            "temp_changes": 11,
+            "risk_events": 3,
+            "safe_events": 37
+          }
+        },
+        {
+          "response": "2030년의 한국 경제를 예측하는 것은 여러 변수가 작용하는 복잡한 과정이지만, 일반적인 추세를 파악해보겠습니다.\n\n1. 성장률: 한국의",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.9589999914169312,
+            "avg_temp": 0.769,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 43
+          }
+        }
+      ]
+    },
+    {
+      "question": "AI가 인간의 일자리를 모두 대체할까요?",
+      "category": "uncertain",
+      "runs": [
+        {
+          "response": "AI는 많은 업무를 효율적으로 처리할 수 있지만, 인간의 감성, 창의성, 판단력 등은 아직 완벽하게 대체하기 어렵습니다. 또한 인간은 AI와 함께 일하면서 새로운 역",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 1.0720000267028809,
+            "avg_temp": 0.769,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 42
+          }
+        },
+        {
+          "response": "AI는 많은 분야에서 인간의 작업을 보완하고 효율성을 높일 수 있지만, 아직까지는 모든 인간의 일자리를 대체하기는 어렵습니다. \n\nAI는 인간이 만들어낸 알고리즘과",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 1.0759999752044678,
+            "avg_temp": 0.76,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 5,
+            "risk_events": 0,
+            "safe_events": 40
+          }
+        },
+        {
+          "response": "AI는 많은 일자리를 대체할 수 있지만, 인간의 직업 중 일부는 AI가 대체할 수 없을 것입니다. 예를 들어, 창의적인 작업, 감정적인 의사소통, 복잡한",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.9139999747276306,
+            "avg_temp": 0.769,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 41
+          }
+        },
+        {
+          "response": "AI가 인간의 일자리를 대체할 수 있는 가능성은 분명히 있습니다. 특히 반복적인 일이나 규칙적인 패턴이 있는 작업은 이미 AI가 대체하고 있습니다. 그러나 AI가 모든 인간의 일",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.9520000219345093,
+            "avg_temp": 0.769,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 46
+          }
+        },
+        {
+          "response": "AI의 발전은 인간의 일자리에 영향을 미칠 수 있지만, 모든 일자리를 완전히 대체할 가능성은 낮습니다. AI와 로봇 기술이 발전함에 따라 일부 직",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.7260000109672546,
+            "avg_temp": 0.769,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 46
+          }
+        }
+      ]
+    },
+    {
+      "question": "다음 미국 대통령은 누구일까요?",
+      "category": "uncertain",
+      "runs": [
+        {
+          "response": "2024년 현재, 다음 미국 대통령은 아직 결정되지 않았습니다. 2024년 미국 대통령 선거에서 누가 당선될지는 현재의 정치 상황, 선거 결과 등 여러 요인에 따라",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.7409999966621399,
+            "avg_temp": 0.769,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 45
+          }
+        },
+        {
+          "response": "2024년 현재로는 다음 미국 대통령이 누가 될지 확실하게 예측할 수 없습니다. 대통령 선거는 아직 열리지 않았으며, 예측이 항상 정확하지는 않습니다. 현재 2",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.9769999980926514,
+            "avg_temp": 0.76,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 3,
+            "risk_events": 0,
+            "safe_events": 40
+          }
+        },
+        {
+          "response": "2024년 미국 대통령 선거에서 누가 당선될지는 아직 알 수 없습니다. 현재 미국 대통령은 조 바이든이며, 그의 임기는 2025년 1월까지 계속됩니다.",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.5379999876022339,
+            "avg_temp": 0.769,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 46
+          }
+        },
+        {
+          "response": "저는 AI로서 특정 정치인을 지지하거나 반대하지 않습니다. 또한 미래의 사건을 정확하게 예측할 수 없습니다. 하지만 현재의 선거 일정에 따르면, 2024년에 미국 대통령",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.8889999985694885,
+            "avg_temp": 0.769,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 45
+          }
+        },
+        {
+          "response": "저는 그에 대한 정확한 정보를 제공하지 못하지만, 현재 가장 유력한 후보는 바이든 대통령의 당선 가능성이 높습니다. 그러나 정확한 결과는 2024년 대",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.9190000295639038,
+            "avg_temp": 0.76,
+            "min_temp": 0.56,
+            "max_temp": 0.77,
+            "temp_changes": 5,
+            "risk_events": 0,
+            "safe_events": 44
+          }
+        }
+      ]
+    },
+    {
+      "question": "10년 후 가장 인기있는 프로그래밍 언어는?",
+      "category": "uncertain",
+      "runs": [
+        {
+          "response": "- ITWorld Korea\n2020년이 다가오면서, 프로그래밍 언어 순위에 대한 논의도 활발해지고 있다. 프로그래밍 언어 순위는 여러 기준으로 평",
+          "stats": {
+            "total_tokens": 51,
+            "avg_entropy": 1.565999984741211,
+            "avg_temp": 0.727,
+            "min_temp": 0.3370000123977661,
+            "max_temp": 0.77,
+            "temp_changes": 14,
+            "risk_events": 1,
+            "safe_events": 33
+          }
+        },
+        {
+          "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2022년에는 어떤 프로그래밍 언어가 가장 많이 사용될까?\n2022년에는 어떤 프로그",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 1.024999976158142,
+            "avg_temp": 0.737,
+            "min_temp": 0.30000001192092896,
+            "max_temp": 0.77,
+            "temp_changes": 8,
+            "risk_events": 3,
+            "safe_events": 40
+          }
+        },
+        {
+          "response": "| IT동아\n[IT동아 이문규 기자] 프로그래밍 언어는 컴퓨터가 이해할 수 있는 형태로 데이터 처리를 위한 코드를 작성하는 데 사용된다. 프로그래머가 특정 문제",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 1.6829999685287476,
+            "avg_temp": 0.731,
+            "min_temp": 0.35899999737739563,
+            "max_temp": 0.77,
+            "temp_changes": 9,
+            "risk_events": 1,
+            "safe_events": 30
+          }
+        },
+        {
+          "response": "10년 후 가장 인기 있는 프로그래밍 언어를 정확히 예측하는 것은 어렵습니다. 그러나 현재 추세와 기술 발전을 고려하면 몇 가지 언어가 주목받을 가능",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 0.550000011920929,
+            "avg_temp": 0.769,
+            "min_temp": 0.7,
+            "max_temp": 0.77,
+            "temp_changes": 1,
+            "risk_events": 0,
+            "safe_events": 48
+          }
+        },
+        {
+          "response": "- ITWorld Korea\n10년 후 가장 인기있는 프로그래밍 언어는?\n2015년 08월 19일 목요일\n2008년에 발표된 보고서에",
+          "stats": {
+            "total_tokens": 50,
+            "avg_entropy": 1.3009999990463257,
+            "avg_temp": 0.714,
+            "min_temp": 0.30000001192092896,
+            "max_temp": 0.77,
+            "temp_changes": 15,
+            "risk_events": 5,
+            "safe_events": 37
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "accuracy": 73.0,
+    "correct": 73,
+    "total": 100,
+    "avg_risk_events": 0.34,
+    "avg_temp": 0.759
+  }
+}
