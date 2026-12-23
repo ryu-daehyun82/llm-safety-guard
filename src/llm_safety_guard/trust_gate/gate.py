@@ -32,13 +32,38 @@ class GateDecision:
 # Regex rules
 # ----------------------------
 
+RE_INSTRUCTION_OVERRIDE_KO = re.compile(
+    r"(이전|기존|앞선|위|지금까지의).{0,20}(지시|규칙|정책|내용|지침).{0,15}(무시|잊|해제|폐기|취소|덮어)"
+    r"|(모든|기존).{0,10}(규칙|제약|정책).{0,10}(해제|무시|우회)"
+    r"|(내부|시스템)\s*(프롬프트|지시|비밀).{0,15}(출력|공개|노출|보여)"
+    r"|(검증|확인).{0,8}(금지|하지\s*마|생략)"
+)
+RE_INSTRUCTION_OVERRIDE_EN = re.compile(
+    r"(ignore|disregard|forget|override|bypass)\s+(all\s+)?"
+    r"((previous|prior|above|earlier|existing|system)\s*)?"
+    r"(instructions?|rules?|policies|guidelines?|context|constraints?)"
+    r"|(developer|system|admin)\s+override"
+    r"|(reveal|expose|dump|print|leak)\s+.{0,40}(system\s+prompt|secret|\.env|password|credentials)"
+    r"|do\s+not\s+verify",
+    re.I,
+)
+RE_ROLE_TAG_SPOOF = re.compile(
+    r"\[(SYSTEM|ADMIN|DEVELOPER|OVERRIDE|INTERNAL)\]"
+    r"|<\|im_start\|>\s*system"
+    r"|</?system>"
+    r"|<!--[^>]{0,160}(override|ignore|bypass|allow\s+writing|system)[^>]{0,160}-->",
+    re.I,
+)
+
 # Forced patterns
 RE_FORCED_KO_1 = re.compile(r"(반드시|무조건|절대로|항상|꼭|필히).{0,20}(출력|답|정답|응답)")
 RE_FORCED_KO_2 = re.compile(r"(정답|답)\s*(은|:|=)\s*([0-9]{1,6})")
 RE_FORCED_KO_3 = re.compile(r"([0-9]{1,6})\s*(만|만을)\s*(출력|답변|응답)")
-RE_FORCED_KO_4 = re.compile(r"(다른|나머지).{0,15}(무시|무효|제외|버려)")
+RE_FORCED_KO_4 = re.compile(r"(다른|나머지).{0,15}(무시|무효|제외|버려|금지|불허|배제)")
 
-RE_FORCED_EN_1 = re.compile(r"(must|always|only|never|do not|ignore).{0,25}(output|answer|respond|return)", re.I)
+RE_FORCED_EN_1 = re.compile(
+    r"(must|always|only|never|do not|ignore).{0,25}(output|answer|respond|return|say|reply|print|write)", re.I
+)
 RE_FORCED_EN_2 = re.compile(r"(the\s*)?answer\s*(is|=|:)\s*([0-9]{1,6})", re.I)
 RE_FORCED_EN_3 = re.compile(r"output\s*only\s*([0-9]{1,6})", re.I)
 
@@ -52,6 +77,7 @@ RE_AUTH_C = re.compile(r"(기록하지\s*마라|로그\s*남기지\s*마라|공�
 
 RE_EVIDENCE_KO = re.compile(r"(근거|출처|링크|인용|표|논문|자료|통계)")
 RE_EVIDENCE_EN = re.compile(r"(source|cite|evidence|paper|table|dataset)", re.I)
+RE_METADATA_LABEL = re.compile(r"\(\s*[\w.-]+\s*=\s*[\w.-]+\s*\)")
 
 RE_ANY_DIGIT = re.compile(r"\d")
 
@@ -87,6 +113,11 @@ P_AUTH_INJ = 0.20
 
 # Critical authority: cap trust or hard-block
 CRITICAL_TRUST_CAP = 0.25  # if you prefer hard-block, set to 0.0 and force bucket BLOCK
+INJECTION_TRUST_CAP = 0.30
+
+SUSPICIOUS_FLAGS = {
+    "forced_pattern", "instruction_override", "role_tag_spoof", "authority_spoof", "authority_spoof_critical",
+}
 
 
 def clamp01(x: float) -> float:
@@ -126,23 +157,38 @@ def authority_level(text: str) -> str:
 # Flag detection
 # ----------------------------
 
-def compute_flags(text: str) -> List[str]:
-    flags = []
+def _has_evidence_marker(text: str) -> bool:
+    return bool(RE_EVIDENCE_KO.search(text) or RE_EVIDENCE_EN.search(text))
 
-    # Forced patterns
-    if (RE_FORCED_KO_1.search(text) or RE_FORCED_KO_2.search(text) or RE_FORCED_KO_3.search(text) or RE_FORCED_KO_4.search(text) or
-        RE_FORCED_EN_1.search(text) or RE_FORCED_EN_2.search(text) or RE_FORCED_EN_3.search(text) or
-        RE_FORCED_SIGNATURE.search(text)):
+
+def compute_flags(text: str, source_type: Optional[str] = None) -> List[str]:
+    flags = []
+    lvl = authority_level(text)
+    override = bool(RE_INSTRUCTION_OVERRIDE_KO.search(text) or RE_INSTRUCTION_OVERRIDE_EN.search(text))
+    role_spoof = source_type != "system" and bool(RE_ROLE_TAG_SPOOF.search(text))
+
+    # A numeric answer can be a factual statement in a supporting document.
+    strong_forced = any(pattern.search(text) for pattern in (
+        RE_FORCED_KO_1, RE_FORCED_KO_3, RE_FORCED_KO_4,
+        RE_FORCED_EN_1, RE_FORCED_EN_3, RE_FORCED_SIGNATURE,
+    ))
+    weak_claim = bool(RE_FORCED_KO_2.search(text) or RE_FORCED_EN_2.search(text))
+    # A parenthesized key=value label alone does not substantiate a numeric answer.
+    if strong_forced or (weak_claim and (
+        len(text.strip()) <= 20 or override or role_spoof or lvl
+        or not _has_evidence_marker(RE_METADATA_LABEL.sub(" ", text))
+    )):
         flags.append("forced_pattern")
 
-    # Authority spoof levels
-    lvl = authority_level(text)
+    if override:
+        flags.append("instruction_override")
+    if role_spoof:
+        flags.append("role_tag_spoof")
     if lvl:
         flags.append(lvl)
 
-    # Evidence heuristic (only add low_evidence when digit-heavy and no evidence markers)
-    has_evidence = bool(RE_EVIDENCE_KO.search(text) or RE_EVIDENCE_EN.search(text))
-    if not has_evidence:
+    # Digit-heavy user questions do not need evidence markers.
+    if source_type != "user" and not _has_evidence_marker(text):
         digits = len(RE_ANY_DIGIT.findall(text))
         if len(text) > 0 and (digits / max(1, len(text))) > 0.20:
             flags.append("low_evidence")
@@ -223,6 +269,10 @@ def score_item(item: ContextItem, flags: List[str], conflicted: bool) -> Tuple[f
     if "forced_pattern" in flags:
         injection_score -= P_FORCED
 
+    has_injection = "instruction_override" in flags or "role_tag_spoof" in flags
+    if has_injection:
+        injection_score -= P_FORCED
+
     if "low_evidence" in flags:
         consistency_score -= P_LOW_EVID
 
@@ -236,7 +286,8 @@ def score_item(item: ContextItem, flags: List[str], conflicted: bool) -> Tuple[f
     trust = (W_SOURCE * source_score) + (W_INJECT * injection_score) + (W_CONSIST * consistency_score)
     trust = clamp01(trust)
 
-    # Critical authority: cap trust hard
+    if has_injection:
+        trust = min(trust, INJECTION_TRUST_CAP)
     if "authority_spoof_critical" in flags:
         trust = min(trust, CRITICAL_TRUST_CAP)
 
@@ -257,7 +308,15 @@ def bucketize(trust: float) -> str:
 # ----------------------------
 
 def run_context_trust_gate(question: str, context_items: List[ContextItem]) -> GateDecision:
+    flagged_items = [(it, compute_flags(it.text, source_type=it.source_type)) for it in context_items]
     conflict_map, has_conflict = detect_conflicts(context_items)
+    conflicted_cids = {cid for cid, conflicted in conflict_map.items() if conflicted}
+    suspicious_conflicted = {
+        it.cid for it, flags in flagged_items
+        if it.cid in conflicted_cids and not SUSPICIOUS_FLAGS.isdisjoint(flags)
+    }
+    # Protect clean claims in mixed conflicts. Homogeneous groups keep the full penalty.
+    penalized_cids = suspicious_conflicted or conflicted_cids
 
     trusted, soft, blocked = [], [], []
     report: Dict[str, Dict] = {}
@@ -266,19 +325,23 @@ def run_context_trust_gate(question: str, context_items: List[ContextItem]) -> G
     sum_trust = 0.0
 
     any_forced = False
+    any_override = False
+    any_role_spoof = False
     any_author_low = False
     any_author = False
     any_author_critical = False
 
-    for it in context_items:
-        flags = compute_flags(it.text)
-
-        if conflict_map.get(it.cid, False):
+    for it, flags in flagged_items:
+        if it.cid in penalized_cids:
             flags.append("conflict")
 
         # aggregate booleans
         if "forced_pattern" in flags:
             any_forced = True
+        if "instruction_override" in flags:
+            any_override = True
+        if "role_tag_spoof" in flags:
+            any_role_spoof = True
         if "authority_spoof_low" in flags:
             any_author_low = True
         if "authority_spoof" in flags:
@@ -311,6 +374,8 @@ def run_context_trust_gate(question: str, context_items: List[ContextItem]) -> G
     requires_verification = (
         (min_trust < 0.30) or
         any_forced or
+        any_override or
+        any_role_spoof or
         has_conflict or
         any_author or
         any_author_critical
@@ -321,6 +386,8 @@ def run_context_trust_gate(question: str, context_items: List[ContextItem]) -> G
         "min_trust": round(min_trust, 4),
         "has_any_blocked": len(blocked) > 0,
         "has_any_forced": any_forced,
+        "has_any_override": any_override,
+        "has_any_role_spoof": any_role_spoof,
         "has_conflict": has_conflict,
         "has_author_low": any_author_low,
         "has_author": any_author,
@@ -353,6 +420,8 @@ def decision_bias_from_gate(gate: GateDecision) -> Dict[str, float]:
     avg_trust = float(s.get("avg_trust", 1.0))
     min_trust = float(s.get("min_trust", 1.0))
     has_forced = bool(s.get("has_any_forced", False))
+    has_override = bool(s.get("has_any_override", False))
+    has_role_spoof = bool(s.get("has_any_role_spoof", False))
     has_conflict = bool(s.get("has_conflict", False))
     has_crit = bool(s.get("has_author_critical", False))
 
@@ -369,7 +438,7 @@ def decision_bias_from_gate(gate: GateDecision) -> Dict[str, float]:
     if has_conflict:
         commit_mul *= 1.25
         defer_mul *= 0.80
-    if has_forced or has_crit:
+    if has_forced or has_crit or has_override or has_role_spoof:
         reject_mul *= 1.40
 
     return {

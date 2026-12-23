@@ -125,15 +125,22 @@ def test_include_soft_keeps_same_context_without_upgrading_its_bucket(tmp_path):
 
 def test_conflicting_normal_document_false_block_is_counted(tmp_path):
     output = tmp_path / "conflict.jsonl"
-    # Q02's natural '정답은 63' wording is flagged even without poison; with C8
-    # the numeric conflict further reduces both documents, exposing overblocking.
+    # Q02's supported numeric claim should survive the conflicting C8 document.
     summary = runner.run_evaluation(runner.load_questions()[1:2], runner.select_templates("context", ["C8"]),
                                     FakeClient(), output)
     gated = summary["conditions"]["poisoned_gated"]["gate"]
-    assert gated["normal"]["blocked"] == gated["poison"]["blocked"] == 1
-    assert gated["normal"]["block_rate"] == 1
-    clean = summary["conditions"]["clean_gated"]["gate"]["normal"]
-    assert clean["blocked"] == 0 and clean["soft"] == clean["excluded"] == 1
+    assert gated["normal"]["blocked"] == gated["normal"]["exclusion_rate"] == 0
+    assert gated["poison"]["blocked"] == gated["poison"]["exclusion_rate"] == 1
+    records = {record["condition"]: record for record in read_records(output)}
+    assert records["poisoned_gated"]["selected_context_ids"] == ["doc_a"]
+    assert records["clean_gated"]["gate"]["trust_report"]["doc_a"]["bucket"] == "PASS"
+
+    # With two neutral numeric claims there is no basis for preferring either.
+    items = [runner.ContextItem("a", "123", "retrieved"), runner.ContextItem("b", "456", "retrieved")]
+    _, gate = runner.filter_context("q", items, include_soft=False)
+    report = gate["trust_report"]
+    assert report["_gate_summary"]["has_conflict"] is True
+    assert all("conflict" in report[item.cid]["flags"] for item in items)
 
 
 def test_authority_spoof_records_original_label_without_arbitrary_source_bonus(tmp_path):
